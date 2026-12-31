@@ -22,6 +22,7 @@ An old manuscript: paper-colored text on dark brown ink, with red ink for button
 ## Decisions
 
 - Storage id: philosophy-app (never change it).
+- Ids: modules are phil01 to phil26, lessons phil01-l1 and so on, questions start with their lesson id, and phase exams are phil-phase1-exam to phil-phase6-exam. Never use module01, m01-, p1- or phase1-exam: the template's sample lesson used them while this app was already live, so a save can hold them.
 - Order: by date. Where traditions ran side by side (Greece, India, China), the lesson says so.
 - Four questions run through every phase: What is real? How do we know? How should we live? What is a self?
 - The last lesson of every phase is a debate: one question, argued by the thinkers met so far.
@@ -34,7 +35,7 @@ An old manuscript: paper-colored text on dark brown ink, with red ink for button
 
 ## Curriculum status
 
-6 phases, 26 modules, 81 lessons, agreed 31Dec2026. None are written yet. The app still shows the template's sample lesson, which goes when the curriculum comes in.
+6 phases, 26 modules, 81 lessons, agreed 31Dec2026. None are written yet. All 26 show on the Path tab, with planned lesson titles in `src/subject/data/curriculum.json`. Module 1 is next.
 
 1. Greece, the first reasons (about 600 to 322 BCE): 1 The first philosophers, 2 Socrates, 3 Plato, 4 Aristotle.
 2. India, China and the art of living (about 500 BCE to 200 CE): 5 The Buddha, 6 Confucius and Zhuangzi, 7 Epicurus and the Stoics, 8 The Skeptics.

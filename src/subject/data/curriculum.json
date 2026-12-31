@@ -1,51 +1,436 @@
 {
- "title": "Sample curriculum",
- "phases": [
-  {
-   "id": "phase1",
-   "number": 1,
-   "title": "Sample phase: how the app works",
-   "focus": "One worked module that shows every card, question type and exam"
-  },
-  {
-   "id": "phase2",
-   "number": 2,
-   "title": "Your first real phase",
-   "focus": "Planned modules sit here as locked slots until their lessons are written"
-  }
- ],
- "modules": [
-  {
-   "id": "module01",
-   "number": 1,
-   "phase": "phase1",
-   "title": "Sample module: Slopes, Vectors and Projectiles",
-   "concepts": "Velocity as a slope, distance as an area, vectors as arrows with components, projectiles",
-   "mathRefresher": "Derivatives as slopes, integrals as accumulated area, dimensional analysis",
-   "simulation": "Drag a position graph, vector tips and a launch angle and watch the numbers update",
-   "plannedLessons": 3,
-   "plannedTitles": [
-    "Slopes and areas: velocity from position",
-    "Vectors: arrows with components",
-    "Projectiles and dimensional scaling"
-   ]
-  },
-  {
-   "id": "module02",
-   "number": 2,
-   "phase": "phase2",
-   "title": "Your first module",
-   "concepts": "Replace this slot with the first module of your subject's syllabus",
-   "mathRefresher": "The refresher this module needs, if any",
-   "simulation": "The touch simulation that shows the idea before any symbols",
-   "plannedLessons": 5,
-   "plannedTitles": [
-    "First lesson title",
-    "Second lesson title",
-    "Third lesson title",
-    "Fourth lesson title",
-    "Fifth lesson title"
-   ]
-  }
- ]
+  "title": "Philosophy Mastery curriculum (agreed 31Dec2026)",
+  "phases": [
+    {
+      "id": "phase1",
+      "number": 1,
+      "title": "Greece: the first reasons",
+      "focus": "About 600 to 322 BCE. Myths give way to reasons, and reasons get tested"
+    },
+    {
+      "id": "phase2",
+      "number": 2,
+      "title": "India, China and the art of living",
+      "focus": "About 500 BCE to 200 CE. How to live well, asked in three places in the same centuries"
+    },
+    {
+      "id": "phase3",
+      "number": 3,
+      "title": "Faith and reason",
+      "focus": "About 400 to 1350. What reason can prove, and where belief takes over"
+    },
+    {
+      "id": "phase4",
+      "number": 4,
+      "title": "The modern turn: what can I know?",
+      "focus": "1641 to 1788. Doubt everything, then rebuild knowledge and duty from the ground up"
+    },
+    {
+      "id": "phase5",
+      "number": 5,
+      "title": "Freedom, happiness and history",
+      "focus": "1789 to 1907. Rights, the greatest happiness, and what to live by when old certainties go"
+    },
+    {
+      "id": "phase6",
+      "number": 6,
+      "title": "The last hundred years or so",
+      "focus": "1900s to today. Language, meaning, science, justice and thinking machines"
+    }
+  ],
+  "modules": [
+    {
+      "id": "phil01",
+      "number": 1,
+      "phase": "phase1",
+      "title": "The first philosophers",
+      "concepts": "Thales, Heraclitus, Parmenides, Zeno and Democritus: is change real, and what is everything made of?",
+      "mathRefresher": "A claim and the reason behind it",
+      "simulation": "Cut Zeno's distance in half again and again and see whether the runner arrives",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Thales: a reason in place of a myth",
+        "Heraclitus and Parmenides: is change real?",
+        "Zeno and Democritus: paradoxes and atoms"
+      ]
+    },
+    {
+      "id": "phil02",
+      "number": 2,
+      "phase": "phase1",
+      "title": "Socrates",
+      "concepts": "The examined life, asking what a word means, knowing that you do not know",
+      "mathRefresher": "Definition and counterexample",
+      "simulation": "Draw a boundary around a word, then drop in cases until one breaks it",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "What do you mean by that?",
+        "The counterexample",
+        "The trial: why Socrates stayed"
+      ]
+    },
+    {
+      "id": "phil03",
+      "number": 3,
+      "phase": "phase1",
+      "title": "Plato",
+      "concepts": "The Forms, the cave, the ring that makes you invisible, the just city",
+      "mathRefresher": "The analogy, and where it stops working",
+      "simulation": "Move the fire and the puppets in the cave and watch what the prisoners see",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "The cave: shadows and things",
+        "The Forms: what all circles share",
+        "The ring: would you be good unseen?"
+      ]
+    },
+    {
+      "id": "phil04",
+      "number": 4,
+      "phase": "phase1",
+      "title": "Aristotle",
+      "concepts": "Four kinds of why, substance and form against Plato's Forms, valid arguments, character as a habit",
+      "mathRefresher": "The valid argument",
+      "simulation": "Slide between too little and too much and find where courage sits",
+      "plannedLessons": 4,
+      "plannedTitles": [
+        "Back to earth: Aristotle answers Plato",
+        "The valid argument",
+        "Character: the middle that is not average",
+        "Debate: is there more than what we can see?"
+      ]
+    },
+    {
+      "id": "phil05",
+      "number": 5,
+      "phase": "phase2",
+      "title": "The Buddha",
+      "concepts": "Suffering and its cause, impermanence, no fixed self",
+      "mathRefresher": "Taking a thing apart to test whether it is one thing",
+      "simulation": "Take a chariot apart piece by piece and mark when it stops being a chariot",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Why we suffer",
+        "No fixed self: the chariot",
+        "The way out: the eightfold path"
+      ]
+    },
+    {
+      "id": "phil06",
+      "number": 6,
+      "phase": "phase2",
+      "title": "Confucius and Zhuangzi",
+      "concepts": "Roles, ritual and humaneness, then letting go of fixed points of view",
+      "mathRefresher": "Changing the point of view",
+      "simulation": "Switch between the butterfly and the dreamer and see which facts could tell them apart",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Confucius: becoming good through your roles",
+        "Zhuangzi: the cook who follows the grain",
+        "The butterfly: whose point of view?"
+      ]
+    },
+    {
+      "id": "phil07",
+      "number": 7,
+      "phase": "phase2",
+      "title": "Epicurus and the Stoics",
+      "concepts": "Simple pleasures, the fear of death, what is in your control",
+      "mathRefresher": "Sorting what you control from what you do not",
+      "simulation": "Sort a day's worries into yours and not yours and watch the load change",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Epicurus: what is worth wanting",
+        "The Stoics: what is in your control",
+        "Fate and choice: can both be true?"
+      ]
+    },
+    {
+      "id": "phil08",
+      "number": 8,
+      "phase": "phase2",
+      "title": "The Skeptics",
+      "concepts": "Equal arguments on both sides, suspending judgment, living without certainty",
+      "mathRefresher": "Suspending judgment",
+      "simulation": "Balance the reasons for and against on a scale until neither side wins",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "What if nobody knows?",
+        "Reasons that never end",
+        "Debate: what makes a good life?"
+      ]
+    },
+    {
+      "id": "phil09",
+      "number": 9,
+      "phase": "phase3",
+      "title": "Augustine",
+      "concepts": "Time as something the mind measures, evil as a lack, the divided will",
+      "mathRefresher": "Looking inward as evidence",
+      "simulation": "Stretch the present moment and see how little of it is really now",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "What is time?",
+        "If God is good, why is there evil?",
+        "The divided will"
+      ]
+    },
+    {
+      "id": "phil10",
+      "number": 10,
+      "phase": "phase3",
+      "title": "Avicenna, al-Ghazali and Averroes",
+      "concepts": "The floating man, cause as habit, reason and faith together",
+      "mathRefresher": "The thought experiment",
+      "simulation": "Bring fire to cotton many times and ask what you saw besides one thing after another",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Avicenna: the floating man",
+        "Al-Ghazali: does fire have to burn?",
+        "Averroes: can reason and faith agree?"
+      ]
+    },
+    {
+      "id": "phil11",
+      "number": 11,
+      "phase": "phase3",
+      "title": "Anselm, Aquinas and Ockham",
+      "concepts": "Proofs of God from an idea and from the world, the lost island, the razor",
+      "mathRefresher": "Parody: running the same argument on something silly",
+      "simulation": "Swap the subject of Anselm's argument and see what else it would prove",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Anselm: from an idea to existence?",
+        "Aquinas: from the world to a first cause",
+        "Ockham's razor, and a debate: can reason prove God?"
+      ]
+    },
+    {
+      "id": "phil12",
+      "number": 12,
+      "phase": "phase4",
+      "title": "Descartes",
+      "concepts": "Doubting everything, I think therefore I am, mind and body",
+      "mathRefresher": "Doubt as a test",
+      "simulation": "Switch off everything you could be wrong about and see what stays lit",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Doubt everything",
+        "I think, therefore I am",
+        "Two kinds of stuff: mind and body"
+      ]
+    },
+    {
+      "id": "phil13",
+      "number": 13,
+      "phase": "phase4",
+      "title": "Hobbes and Pascal",
+      "concepts": "The state of nature, the social contract, betting on what you cannot know",
+      "mathRefresher": "The payoff table and expected value",
+      "simulation": "Play the same bargain with a stranger again and again and watch trust rise or fall",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Hobbes: life without rules",
+        "The deal: why cooperate?",
+        "Pascal's wager: how to bet when you cannot know"
+      ]
+    },
+    {
+      "id": "phil14",
+      "number": 14,
+      "phase": "phase4",
+      "title": "Spinoza, Locke and Leibniz",
+      "concepts": "One substance, the blank slate, memory and personal identity, the best of all worlds",
+      "mathRefresher": "The puzzle case that splits two ideas",
+      "simulation": "Swap the memories of the prince and the cobbler and decide who is who",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Spinoza: everything is one thing",
+        "Locke: the blank slate and the same person",
+        "Leibniz answers Locke: what the mind brings"
+      ]
+    },
+    {
+      "id": "phil15",
+      "number": 15,
+      "phase": "phase4",
+      "title": "Hume",
+      "concepts": "Cause as habit, the problem of induction, miracles, the gap between is and ought",
+      "mathRefresher": "Weighing evidence",
+      "simulation": "Set how rare an event is and how reliable the witness is, then see what to believe",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Cause: what do you really see?",
+        "Why expect the sun to rise?",
+        "Miracles: weigh the witness"
+      ]
+    },
+    {
+      "id": "phil16",
+      "number": 16,
+      "phase": "phase4",
+      "title": "Kant",
+      "concepts": "What the mind adds to experience, duty, the rule everyone could follow, people as ends",
+      "mathRefresher": "The universal rule test",
+      "simulation": "Let everyone follow your rule and watch whether it can survive",
+      "plannedLessons": 4,
+      "plannedTitles": [
+        "Kant wakes up: the mind adds the frame",
+        "The rule everyone could follow",
+        "People are never only tools",
+        "Debate: does knowledge start in the mind or the senses?"
+      ]
+    },
+    {
+      "id": "phil17",
+      "number": 17,
+      "phase": "phase5",
+      "title": "Wollstonecraft, Bentham and Mill",
+      "concepts": "Equal rights, the greatest happiness, higher pleasures, liberty and harm",
+      "mathRefresher": "Adding up consequences",
+      "simulation": "Spread a fixed amount of good across people and compare the totals",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Wollstonecraft: who counts?",
+        "Bentham: adding up happiness",
+        "Mill: better pleasures and the limits of power"
+      ]
+    },
+    {
+      "id": "phil18",
+      "number": 18,
+      "phase": "phase5",
+      "title": "Hegel and Marx",
+      "concepts": "History moving through conflict, recognition, work and class",
+      "mathRefresher": "Finding the conflict inside a position",
+      "simulation": "Push one side of a conflict and watch a new arrangement form",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Hegel: conflict moves history",
+        "Master and servant: needing to be seen",
+        "Marx: who owns the work?"
+      ]
+    },
+    {
+      "id": "phil19",
+      "number": 19,
+      "phase": "phase5",
+      "title": "Kierkegaard and Nietzsche",
+      "concepts": "The leap, anxiety, the death of God, making your own values",
+      "mathRefresher": "Asking where a value came from",
+      "simulation": "Live the same day forever and see which choices you would keep",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Kierkegaard: the leap",
+        "Nietzsche: after the old certainties",
+        "Would you live it all again?"
+      ]
+    },
+    {
+      "id": "phil20",
+      "number": 20,
+      "phase": "phase5",
+      "title": "Peirce and James",
+      "concepts": "Meaning as practical difference, truth as what works, belief as a habit of action",
+      "mathRefresher": "The practical difference test",
+      "simulation": "Change the answer to a question and see whether anything else changes",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Peirce: what difference does it make?",
+        "James: is it true because it works?",
+        "Debate: should you live by duty, happiness or your own values?"
+      ]
+    },
+    {
+      "id": "phil21",
+      "number": 21,
+      "phase": "phase6",
+      "title": "Russell and Wittgenstein",
+      "concepts": "Appearance and reality, logic and language, language games, the beetle in the box",
+      "mathRefresher": "Checking the words before the question",
+      "simulation": "Pass around boxes nobody else can open and see what the word beetle can mean",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Russell: what the table really looks like",
+        "Wittgenstein: meaning is use",
+        "The beetle in the box"
+      ]
+    },
+    {
+      "id": "phil22",
+      "number": 22,
+      "phase": "phase6",
+      "title": "Sartre, de Beauvoir and Camus",
+      "concepts": "Freedom without instructions, how society makes roles, the absurd",
+      "mathRefresher": "Spotting the excuse",
+      "simulation": "Follow a choice back and see which reasons were really yours",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Sartre: no instructions",
+        "De Beauvoir: made, not born",
+        "Camus: Sisyphus and the absurd"
+      ]
+    },
+    {
+      "id": "phil23",
+      "number": 23,
+      "phase": "phase6",
+      "title": "Popper and Kuhn",
+      "concepts": "Falsifiability, normal science, revolutions, what counts as progress",
+      "mathRefresher": "The test that could prove you wrong",
+      "simulation": "Guess the rule behind the numbers and find the test that could sink your guess",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Popper: the test that could fail",
+        "Kuhn: when the whole picture changes",
+        "So is science true?"
+      ]
+    },
+    {
+      "id": "phil24",
+      "number": 24,
+      "phase": "phase6",
+      "title": "Foot, Rawls and Nozick",
+      "concepts": "The runaway trolley, the veil of ignorance, fair shares against free choices",
+      "mathRefresher": "Choosing before you know your place",
+      "simulation": "Set the incomes of three groups, then find out which group you landed in",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "The trolley: may you harm one to save five?",
+        "Rawls: choose before you know your place",
+        "Nozick answers: whose is it to share?"
+      ]
+    },
+    {
+      "id": "phil25",
+      "number": 25,
+      "phase": "phase6",
+      "title": "Turing, Nagel, Searle and Parfit",
+      "concepts": "The imitation game, what it is like, the Chinese room, copies and identity",
+      "mathRefresher": "The thought experiment, pushed one step further",
+      "simulation": "Replace a brain one piece at a time and mark when, if ever, you are gone",
+      "plannedLessons": 4,
+      "plannedTitles": [
+        "Turing: can a machine think?",
+        "Nagel: what is it like to be a bat?",
+        "Searle: the room that speaks Chinese",
+        "Parfit: would the copy be you?"
+      ]
+    },
+    {
+      "id": "phil26",
+      "number": 26,
+      "phase": "phase6",
+      "title": "The long conversation",
+      "concepts": "Free will from the Stoics to Frankfurt, respect, benefit and justice in medicine, every tool at once",
+      "mathRefresher": "All the tools together",
+      "simulation": "Trace one question along the timeline and see who answers whom",
+      "plannedLessons": 3,
+      "plannedTitles": [
+        "Free will: the question that never closed",
+        "Frankfurt: free without another option?",
+        "Debate: one hard decision in medicine, argued from every side"
+      ]
+    }
+  ]
 }
