@@ -17,29 +17,51 @@ export default {
   // Storage key for progress on the device. Every app needs its own: all your GitHub Pages
   // apps live on the same site (<user>.github.io), so two apps with the same id would share
   // one save. Lowercase letters, digits and dashes. Never change it after you start studying.
-  id: 'learning-app-template',
+  id: 'philosophy-app',
 
-  name: 'Learning Mastery', // home screen title, install name and browser tab
-  shortName: 'Learning', // label under the Home Screen icon (12 characters or fewer)
-  description: 'Five-minute micro-lessons with guided practice and spaced review. Works fully offline.',
-  tagline: 'from first ideas to mastery', // Path tab: "N modules in N phases, <tagline>"
+  name: 'Philosophy Mastery', // home screen title, install name and browser tab
+  shortName: 'Philosophy', // label under the Home Screen icon (12 characters or fewer)
+  description: 'Philosophy as one long conversation, in time order. Short lessons, thought experiments you can handle and spaced review. Works fully offline.',
+  tagline: 'from the first Greeks to today', // Path tab: "N modules in N phases, <tagline>"
 
   /* ------------------------------------------------------------------ */
   /* Look                                                                */
   /* ------------------------------------------------------------------ */
 
   theme: {
-    // Status bar, splash screen and the install background. Matches the dark "ink" palette.
-    background: '#0b1020',
-    // One color per phase on the Path and Progress tabs (hex, used for rings and gradients).
-    phaseColors: ['#22d3ee', '#a3e635', '#fbbf24', '#a78bfa', '#f472b6'],
+    // Status bar, splash screen and the install background. Matches ink-900 in src/subject/theme.css.
+    background: '#17100a',
+    // One color per phase on the Path and Progress tabs, named after old manuscript pigments:
+    // red ink, ochre, verdigris, lapis, murex purple, rose madder.
+    phaseColors: ['#e8704f', '#d9b25f', '#7fb08a', '#7a9fd6', '#b58cc9', '#dd8f9c'],
     // The accent color for buttons, progress bars and the active tab is set in
     // src/subject/theme.css, where Tailwind can see it.
-    // Optional: restyle the simulation canvas and the reference sheet diagrams. List only the
-    // colors to change; the names and defaults are COLORS in src/utils/draw.js and C in
-    // src/components/diagrams/primitives.jsx.
-    // simColors: { cyan: '#22d3ee', text: '#e2e8f0' },
-    // diagramColors: { cyan: '#22d3ee', text: '#94a3b8' },
+    // Simulation canvas colors (src/utils/draw.js COLORS): the same pigments on dark brown ink.
+    simColors: {
+      panel: 'rgba(38, 28, 19, 0.94)',
+      grid: 'rgba(236, 217, 184, 0.08)',
+      gridMajor: 'rgba(236, 217, 184, 0.18)',
+      axis: 'rgba(236, 217, 184, 0.55)',
+      text: '#f4e8d0',
+      muted: '#c2ae91',
+      faint: '#8d7a62',
+      cyan: '#7a9fd6',
+      amber: '#d9b25f',
+      pink: '#e8704f',
+      lime: '#7fb08a',
+      violet: '#b58cc9',
+      green: '#7fb08a',
+    },
+    // Reference sheet diagram colors (src/components/diagrams/primitives.jsx C).
+    diagramColors: {
+      axis: '#8d7a62',
+      text: '#c2ae91',
+      cyan: '#7a9fd6',
+      amber: '#d9b25f',
+      pink: '#e8704f',
+      violet: '#b58cc9',
+      lime: '#7fb08a',
+    },
   },
 
   /* ------------------------------------------------------------------ */
@@ -50,29 +72,29 @@ export default {
     // The reference sheet that grows with every finished lesson (the Σ button in a lesson).
     // For a subject without equations call it "Key ideas", "Rules", "Glossary" and so on.
     reference: {
-      tab: 'Equations', // bottom tab label
-      title: 'Equation sheet', // sheet heading
-      item: 'equation', // one entry, lower case
-      items: 'equations', // several entries, lower case
-      pinned: 'Equations on screen', // panel shown under a question
-      pickTitle: 'Pick your equations', // strategy step title
-      buttonSymbol: 'Σ', // how the text refers to the header button
+      tab: 'Key ideas', // bottom tab label
+      title: 'Idea sheet', // sheet heading
+      item: 'idea', // one entry, lower case
+      items: 'ideas', // several entries, lower case
+      pinned: 'Ideas on screen', // panel shown under a question
+      pickTitle: 'Pick your ideas', // strategy step title
+      buttonSymbol: 'scroll', // how the text refers to the header button
     },
-    // The second reference tab: short refreshers that guided steps point to as hints
-    // (src/subject/data/mathMoves.json). Set enabled to false to hide the tab.
+    // The second reference tab: the thinking tools, each added when the thinker who made it famous
+    // comes up (src/subject/data/mathMoves.json). Off until Module 1 brings the first ones.
     skills: {
-      enabled: true,
-      tab: 'Math moves',
-      title: 'Math moves',
-      subtitle: 'Algebra and calculus refreshers',
-      intro: 'The algebra and calculus moves that derivations use, each with what it is, why it is allowed and a small example. Inside a derivation, the hint button opens the one you need.',
-      item: 'Math move',
+      enabled: false,
+      tab: 'Thinking tools',
+      title: 'Thinking tools',
+      subtitle: 'Ways to test an idea',
+      intro: 'The tools philosophers use to test an idea, each with what it is, why it works and a small example. They arrive in the order history found them.',
+      item: 'Thinking tool',
     },
     // Field names shown when a module is opened on the Path tab (from src/subject/data/curriculum.json).
     module: {
-      concepts: 'Core concepts',
-      refresher: 'Math refresher',
-      simulation: 'Touch simulation',
+      concepts: 'Core ideas',
+      refresher: 'Thinking tool',
+      simulation: 'Thought experiment',
     },
     // Text for a "preview" module that opens early (a module with "preview": true).
     previewNote: 'Preview module: open early so you can try it now.',
@@ -82,40 +104,39 @@ export default {
   /* Teaching styles                                                     */
   /* ------------------------------------------------------------------ */
 
-  // Every lesson plays the same card sequence. The names and section titles are yours to set
-  // per subject; the layout and order stay the same. The defaults follow the physics app:
-  // a Carlo Rovelli style hook, a Newton Principia style picture first, Richard Feynman style
-  // plain words, and Feynman sanity checks.
+  // Every lesson plays the same card sequence. For philosophy: a storyteller's opening in the place
+  // and year where the question came up, a thought experiment to handle before anyone names the
+  // theory, Bertrand Russell's plain prose for the argument, and then the next thinker's objection.
   teaching: {
     hook: {
-      label: 'The Big Picture', // card 1: the story that opens the lesson
-      wonder: 'What is strange here',
-      relational: 'Relative to what?',
+      label: 'The Question', // card 1: where and when the question came up
+      wonder: 'Why it is puzzling',
+      relational: 'Who it answers',
       begin: 'Begin',
     },
     picture: {
-      label: 'Geometric Truth', // card 2: the simulation, before any symbols
+      label: 'Thought Experiment', // card 2: the case to handle, before any theory is named
       tryThis: 'Try this',
-      locked: 'Move the simulation first',
-      reveal: 'What does the picture show?',
-      shows: 'What the picture shows',
+      locked: 'Try the case first',
+      reveal: 'What does the case show?',
+      shows: 'What the case shows',
     },
     explain: {
-      label: 'What, How & Why', // card 3: plain words, then the equation
-      toy: 'Toy model',
-      what: 'What the operation is',
-      measures: 'What we are measuring',
-      why: 'Why we care',
+      label: 'The Argument', // card 3: plain words, one reason at a time
+      toy: 'A simple version',
+      what: 'What the claim is',
+      measures: 'What it tries to explain',
+      why: 'Why it matters',
       everyday: 'In everyday life',
-      show: 'Show the equation',
-      formula: 'The equation',
+      show: 'Show the key idea',
+      formula: 'The key idea',
       names: 'Now it has a name',
     },
     sanity: {
-      label: 'Feynman Sanity Check', // checks at the extremes and under scaling
-      limit: 'Extreme limit',
-      scaling: 'Scaling ratio',
-      reveal: 'Guess first, then check',
+      label: 'The Objection', // the reply, then the idea at an extreme and at another scale
+      limit: 'Push it to the extreme',
+      scaling: 'Change the scale',
+      reveal: 'Decide first, then check',
     },
   },
 
@@ -125,10 +146,9 @@ export default {
 
   rules: {
     // Minimum derivation-first questions ("plan.derive") per lesson, per module and per exam,
-    // by phase id. Phases not listed use "default". Set all to 0 for a subject without derivations.
+    // by phase id. Phases not listed use "default". All 0 here: philosophy has no derivations.
     ramp: {
-      phase1: { lesson: 0, module: 1, exam: 2 },
-      default: { lesson: 0, module: 1, exam: 2 },
+      default: { lesson: 0, module: 0, exam: 0 },
     },
     moduleExamMin: 6, // questions in every end-of-module exam
     phaseExamPerModule: 3, // questions per written module in every end-of-phase exam
