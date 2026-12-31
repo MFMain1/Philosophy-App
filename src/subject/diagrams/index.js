@@ -6,14 +6,14 @@
 import * as D from './shapes.jsx'
 
 export const DIAGRAMS = {
-  slope: D.Slope,
-  ramp: D.Ramp,
-  area: D.Area,
-  trapezoid: D.Trapezoid,
-  pythagoras: D.Pythagoras,
-  components: D.Components,
-  'tip-to-tail': D.TipToTail,
-  projectile: D.Projectile,
-  range: D.Range,
-  apex: D.Apex,
+  'claim-reason': D.ClaimReason,
+  'one-stuff': D.OneStuff,
+  supports: D.Supports,
+  centered: D.Centered,
+  river: D.River,
+  'from-nothing': D.FromNothing,
+  unchanging: D.Unchanging,
+  halves: D.Halves,
+  'endless-sum': D.EndlessSum,
+  atoms: D.Atoms,
 }

@@ -1,0 +1,124 @@
+{
+ "id": "phil-phase1-exam",
+ "phase": "phase1",
+ "passMark": 0.75,
+ "minutes": 8,
+ "questions": [
+  {
+   "id": "phil-phase1-exam-01",
+   "module": "phil01",
+   "type": "sort",
+   "prompt": "Whose answer is it?",
+   "groups": [
+    "Thales",
+    "Heraclitus",
+    "Parmenides",
+    "Democritus"
+   ],
+   "items": [
+    {
+     "text": "One stuff is under everything, and it is water.",
+     "group": 0,
+     "why": "The first answer from Miletus."
+    },
+    {
+     "text": "A thing can last because its parts keep changing.",
+     "group": 1,
+     "why": "The river."
+    },
+    {
+     "text": "What truly is never begins, never ends and never changes.",
+     "group": 2,
+     "why": "It follows from nothing coming from nothing."
+    },
+    {
+     "text": "Things change when bits that never change trade places.",
+     "group": 3,
+     "why": "Atoms in the void."
+    },
+    {
+     "text": "Empty space is as real as the things in it.",
+     "group": 3,
+     "why": "Atoms need room to move."
+    }
+   ],
+   "explanation": "Each answer reacts to an earlier one: one stuff, then the change itself, then an argument against change, then atoms that make room for both.",
+   "equations": [
+    "idea-one-stuff",
+    "idea-flux",
+    "idea-no-change",
+    "idea-atoms"
+   ]
+  },
+  {
+   "id": "phil-phase1-exam-02",
+   "module": "phil01",
+   "type": "puzzle",
+   "kind": "limiting-case",
+   "prompt": "Someone says: \"You make choices because a tiny decider in your head makes them for you.\" Push it the way Aristotle pushed Thales. What do you ask?",
+   "choices": [
+    "Who makes the choices inside the tiny decider?",
+    "How big is the tiny decider?",
+    "Is the tiny decider made of water?",
+    "Does the tiny decider ever change?"
+   ],
+   "answer": 0,
+   "explanation": "The tiny decider chooses too, so it needs a decider of its own, and so on without end. The answer raises the same question again, like a support that needs a support.",
+   "equations": [
+    "idea-regress"
+   ]
+  },
+  {
+   "id": "phil-phase1-exam-03",
+   "module": "phil01",
+   "type": "puzzle",
+   "kind": "scaling",
+   "prompt": "An ant takes 60 seconds to cross a table. A beetle walks 6 times as fast. Whose crossing does Zeno's halving argument threaten more?",
+   "choices": [
+    "Both the same: every crossing has the same endless halves",
+    "The ant's, because it is slower",
+    "The beetle's, because it is faster",
+    "Neither: a table cannot be cut in half"
+   ],
+   "answer": 0,
+   "explanation": "The halves are the same shares of the same table at any speed. The ant's times add up to 60 seconds and the beetle's to 10. Both totals are finite, so both arrive.",
+   "equations": [
+    "idea-halves",
+    "idea-endless-sum"
+   ]
+  },
+  {
+   "id": "phil-phase1-exam-04",
+   "module": "phil01",
+   "type": "spot",
+   "prompt": "Someone claims that a wall will never be painted. Tap the weak step.",
+   "lines": [
+    {
+     "text": "Today I paint half of the wall, then half of what is left.",
+     "why": "A fair description of the plan."
+    },
+    {
+     "text": "After every turn, some wall is left.",
+     "why": "True: half of something is still something."
+    },
+    {
+     "text": "Each turn takes half as long as the one before.",
+     "why": "True at a steady pace, because the patch is half the size."
+    },
+    {
+     "text": "A job with endlessly many turns takes forever.",
+     "why": "The weak step. By the line above, the times shrink fast enough to have a finite total."
+    },
+    {
+     "text": "So the wall will never be painted.",
+     "why": "It follows only from the weak step."
+    }
+   ],
+   "answer": 3,
+   "explanation": "If the first turn takes 1 hour, the turns take 1, 1/2, 1/4 and so on, and all of them fit into 2 hours. Endless steps can have a finite total.",
+   "equations": [
+    "idea-endless-sum"
+   ]
+  }
+ ]
+}
