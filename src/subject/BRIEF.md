@@ -26,16 +26,19 @@ An old manuscript: paper-colored text on dark brown ink, with red ink for button
 - Order: by date. Where traditions ran side by side (Greece, India, China), the lesson says so.
 - Four questions run through every phase: What is real? How do we know? How should we live? What is a self?
 - The last lesson of every phase is a debate: one question, argued by the thinkers met so far.
-- Question formats: multiple choice, touch simulations and the keypad work today. Three formats are planned, to be built in the template first: sort the claims, put in order, find the weak step.
+- Question formats: sort the claims, put in order and find the weak step (engine 1.8.0), plus multiple choice and touch simulations. Every lesson uses at least three of them.
+- Weak step questions write out the step the thinker never said, and that is usually the answer. Each other line says why it holds.
 - Keypad: only where numbers help the argument (Modules 13, 15, 17 and 24).
-- Reference sheet: key ideas in plain words, called the Idea sheet. The engine still needs a plain text option for its entries, because today each one must be a formula.
-- Thinking tools tab: each tool arrives when the thinker who made it famous does (the counterexample with Socrates, the valid argument with Aristotle). Turn it on (`labels.skills.enabled`) with the first tools in Module 1.
+- Reference sheet: key ideas in plain words, called the Idea sheet. One or two sentences per entry, named after the thinker, because the entry stays on screen above its questions.
+- Thinking tools tab: each tool arrives when the thinker who made it famous does (the counterexample with Socrates, the valid argument with Aristotle). Module 1 brings the first five: claim and reason, the unsaid step, ask again, look for a difference, follow it to the absurd.
 - Difficulty: no derivations. Debates get longer as more thinkers join.
 - Sources: every reading pointer names a specific book, chapter or section, checked before its lesson ships.
+- Honest history: say so when the evidence is thin or scholars disagree (Thales left no book, the famous river line comes from Plato, and how strict Parmenides was is still argued). Describe what a fragment says in our own words.
+- The phase exam grows with its phase, at least three questions per written module. It opens once all modules of the phase are written and finished.
 
 ## Curriculum status
 
-6 phases, 26 modules, 81 lessons, agreed 31Dec2026. None are written yet. All 26 show on the Path tab, with planned lesson titles in `src/subject/data/curriculum.json`. Module 1 is next.
+6 phases, 26 modules, 81 lessons, agreed 31Dec2026. All 26 show on the Path tab, with planned lesson titles in `src/subject/data/curriculum.json`. Module 1 is written: 3 lessons, its exam and 4 questions for the Phase 1 exam. Module 2, Socrates, is next, and it brings the counterexample, which Module 1 already mentions.
 
 1. Greece, the first reasons (about 600 to 322 BCE): 1 The first philosophers, 2 Socrates, 3 Plato, 4 Aristotle.
 2. India, China and the art of living (about 500 BCE to 200 CE): 5 The Buddha, 6 Confucius and Zhuangzi, 7 Epicurus and the Stoics, 8 The Skeptics.

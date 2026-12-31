@@ -81,15 +81,18 @@ export default {
       buttonSymbol: 'scroll', // how the text refers to the header button
     },
     // The second reference tab: the thinking tools, each added when the thinker who made it famous
-    // comes up (src/subject/data/mathMoves.json). Off until Module 1 brings the first ones.
+    // comes up (src/subject/data/mathMoves.json).
     skills: {
-      enabled: false,
+      enabled: true,
       tab: 'Thinking tools',
       title: 'Thinking tools',
       subtitle: 'Ways to test an idea',
       intro: 'The tools philosophers use to test an idea, each with what it is, why it works and a small example. They arrive in the order history found them.',
       item: 'Thinking tool',
+      why: 'Why it works',
     },
+    // The name shown on a question format, when the engine's own name does not fit.
+    questions: { sort: 'Sort the claims' },
     // Field names shown when a module is opened on the Path tab (from src/subject/data/curriculum.json).
     module: {
       concepts: 'Core ideas',

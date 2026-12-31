@@ -1,0 +1,1334 @@
+{
+ "id": "phil01",
+ "number": 1,
+ "phase": "phase1",
+ "title": "The first philosophers",
+ "subtitle": "Thales to Democritus: is change real, and what is everything made of?",
+ "prerequisites": [],
+ "equations": [
+  {
+   "id": "idea-claim-reason",
+   "lesson": "phil01-l1",
+   "name": "A claim and its reason",
+   "text": "A claim says what is so. A reason says why anyone should believe it.",
+   "meaning": "With a reason on the table, other people can test the claim and answer back.",
+   "diagram": "claim-reason"
+  },
+  {
+   "id": "idea-one-stuff",
+   "lesson": "phil01-l1",
+   "name": "Thales: one stuff under everything",
+   "text": "Behind the many things we see there is one basic stuff. Thales says it is water.",
+   "meaning": "Ice, water and steam look like three things and are one.",
+   "diagram": "one-stuff"
+  },
+  {
+   "id": "idea-regress",
+   "lesson": "phil01-l1",
+   "name": "Aristotle's question to Thales",
+   "text": "If everything needs a support, the support needs one too, and the question never ends.",
+   "meaning": "An answer that raises the same question again has not answered it.",
+   "diagram": "supports"
+  },
+  {
+   "id": "idea-no-reason",
+   "lesson": "phil01-l1",
+   "name": "Anaximander: no reason, no move",
+   "text": "If there is no reason to go one way rather than another, a thing stays where it is.",
+   "meaning": "The Earth hangs in the middle, equally far from every side, with nothing under it.",
+   "diagram": "centered"
+  },
+  {
+   "id": "idea-flux",
+   "lesson": "phil01-l2",
+   "name": "Heraclitus: same river, new water",
+   "text": "Some things stay the same by changing. A river is a river because its water keeps moving.",
+   "meaning": "What lasts is the pattern, while the stuff in it comes and goes.",
+   "diagram": "river"
+  },
+  {
+   "id": "idea-nothing",
+   "lesson": "phil01-l2",
+   "name": "Parmenides: nothing from nothing",
+   "text": "Nothing comes from nothing, so whatever truly is never came to be.",
+   "meaning": "In nothing there is no stuff to build with and no reason to begin.",
+   "diagram": "from-nothing"
+  },
+  {
+   "id": "idea-no-change",
+   "lesson": "phil01-l2",
+   "name": "Parmenides: no real change",
+   "text": "Change would bring in something that was not there before. That would have to come from nothing, so change is not real.",
+   "meaning": "Trust the argument, he says, even when your eyes disagree.",
+   "diagram": "unchanging"
+  },
+  {
+   "id": "idea-halves",
+   "lesson": "phil01-l3",
+   "name": "Zeno: the endless halves",
+   "text": "Every distance can be cut in half, and what is left can be cut again, without end.",
+   "meaning": "Zeno concludes that no runner ever finishes, and that motion makes no sense.",
+   "diagram": "halves"
+  },
+  {
+   "id": "idea-endless-sum",
+   "lesson": "phil01-l3",
+   "name": "Endless steps, finite total",
+   "text": "Endlessly many steps can add up to a finite whole: 1/2 + 1/4 + 1/8 and so on makes 1.",
+   "meaning": "Each half of the run also takes half the time, so the runner arrives.",
+   "diagram": "endless-sum"
+  },
+  {
+   "id": "idea-atoms",
+   "lesson": "phil01-l3",
+   "name": "Democritus: atoms and the void",
+   "text": "Only atoms and empty space are real. Atoms never begin or end, and change is atoms changing places.",
+   "meaning": "Parmenides is right about the atoms, Heraclitus about the things they make.",
+   "diagram": "atoms"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "phil01-l1",
+   "title": "Thales: a reason in place of a myth",
+   "summary": "One stuff under everything, and what holds up the Earth",
+   "minutes": 8,
+   "hook": {
+    "image": "Miletus, a Greek harbor city on the coast of what is now Turkey, about 585 BCE. When the ground shakes, everyone knows why: the god Poseidon is angry. A man named Thales has another answer, that the Earth floats on water and rocks when the water is rough.",
+    "wonder": "Both answers explain the shaking, and only one gives you something to push against. If the Earth floats, you can ask what holds up the water, or why a lump of soil sinks. What makes an answer the kind that can be tested?",
+    "relational": "Thales answers the poets. Homer and Hesiod explained the world by telling who did it, god by god. Thales asks what the world is made of and how it works. He left no book, so we know these ideas through later writers, above all Aristotle, who lived more than 200 years after him."
+   },
+   "deepDive": {
+    "sections": [
+     {
+      "title": "How we know about Thales",
+      "body": [
+       "Thales wrote nothing that survives, and probably no book at all. Aristotle reports the claim about water and then guesses at the reasons with a careful \"perhaps\": food is moist, warmth itself seems to come from moist things, and the seeds of living things are moist.",
+       "Old stories also credit Thales with predicting an eclipse in 585 BCE. The Stanford Encyclopedia calls that report almost certainly wrong. It helps to notice early how thin the evidence is for the first philosophers. For most of them we have a few quoted lines and other people's summaries.",
+       "The break with myth was not a clean one. Thales is also reported to have said that all things are full of gods, and that a magnet has a soul because it can move iron."
+      ]
+     },
+     {
+      "title": "Two more answers from the same city",
+      "body": [
+       "Anaximander doubted that any ordinary stuff could be the basic one. Water, fire, earth and air turn into one another, so he saw no reason to put one of them under the rest. He named the source of everything the boundless: something with no limits and no fixed qualities.",
+       "Anaximenes went back to an ordinary stuff and chose air, with a new idea about how it works. Thin air out and you get fire. Squeeze it and you get wind, then cloud, water, earth and stone. You can try the evidence he is said to have offered: blow on your hand with tight lips and the breath feels cool, then breathe out with your mouth open and it feels warm.",
+       "Three thinkers, one question, three answers, each one built on a complaint about the last. That habit of answering back is what makes this the start of philosophy."
+      ]
+     },
+     {
+      "title": "The tool: a claim and the reason behind it",
+      "body": [
+       "When you read or hear an opinion, look for two things. The claim is the sentence the speaker wants you to accept. The reason is whatever is offered in support. The word \"because\" often marks the border.",
+       "Then ask what has been left unsaid. Thales's case needs water to stay up with no help, and nobody says so out loud. Many arguments fail at exactly the step their author did not notice."
+      ]
+     }
+    ],
+    "reading": [
+     {
+      "source": "Aristotle, Metaphysics",
+      "where": "Book 1, Part 3",
+      "why": "The page where Aristotle reports that Thales made water the first principle, and guesses at the reasons.",
+      "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+     },
+     {
+      "source": "Aristotle, On the Heavens",
+      "where": "Book 2, Part 13",
+      "why": "Holds both answers from this lesson: the Earth floating like a log, with Aristotle's objections, and Anaximander's Earth that has no reason to move.",
+      "url": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+     },
+     {
+      "source": "Stanford Encyclopedia of Philosophy, Presocratic Philosophy",
+      "where": "Section 2: The Milesians",
+      "why": "What modern scholars accept and doubt about Thales, Anaximander and Anaximenes.",
+      "url": "https://plato.stanford.edu/entries/presocratics/"
+     },
+     {
+      "source": "Internet Encyclopedia of Philosophy, Thales of Miletus",
+      "where": "Section 6c: Earthquake Theory",
+      "why": "The ancient sources for the story that opens this lesson.",
+      "url": "https://iep.utm.edu/thales/"
+     },
+     {
+      "source": "Bertrand Russell, A History of Western Philosophy",
+      "where": "Book One, Part I, Chapter II: The Milesian School",
+      "why": "A short, plain account of the three thinkers from Miletus."
+     }
+    ]
+   },
+   "steps": [
+    {
+     "id": "phil01-l1-i1",
+     "type": "intuition",
+     "title": "Three looks, one stuff",
+     "doing": "Move the heat slider slowly from one end to the other. Watch what the dots look like and keep an eye on the count.",
+     "sim": {
+      "type": "one-stuff",
+      "params": {
+       "heat": 1
+      },
+      "controls": [
+       {
+        "type": "slider",
+        "param": "heat",
+        "label": "Heat",
+        "min": 0,
+        "max": 10,
+        "step": 1
+       }
+      ]
+     },
+     "geometry": {
+      "see": "The jar goes from ice to water to steam, and no dot is added or taken away. Three things that look nothing alike turn out to be one stuff. The dots are a modern way to draw it. Thales had only the ice, the water and the steam."
+     },
+     "toy": "Melt a gold ring and pour it into a coin. The ring is gone, the coin is new, and the gold is the same gold.",
+     "what": "Thales makes a claim: one basic stuff lies under everything, and that stuff is water. His own reasons are lost. Aristotle guesses at two of them: everything that lives feeds on what is moist, and the seeds of living things are moist.",
+     "measures": "How a world of so many different things can still be one world, and what stays the same when a thing changes.",
+     "why": "Water turned out to be the wrong answer to a very good question. Science still looks for a few simple things under the many: about a hundred kinds of atoms build everything you can touch.",
+     "everyday": "Bread, pasta and pancakes look nothing alike, and flour is under all three. In a kitchen you already look past the many foods to the one stuff behind them.",
+     "equationText": "Behind the many things we see there is one basic stuff.",
+     "equationNote": "Thales says it is water. The next thinkers in his city kept the question and changed the answer.",
+     "names": [
+      {
+       "term": "claim",
+       "plain": "a sentence that says what is so"
+      },
+      {
+       "term": "reason",
+       "plain": "what is offered in support of a claim, the answer to \"why should I believe that?\""
+      },
+      {
+       "term": "archē",
+       "plain": "Greek for beginning or first principle, the stuff everything else comes from (say ar-KAY)"
+      }
+     ],
+     "sanity": [
+      {
+       "kind": "limit",
+       "ask": "If everything is water, what is a flame made of?",
+       "answer": "Water again, and here the claim strains, because water puts fire out. Anaximander, who came next, said that the basic stuff has no fixed qualities of its own, so that hot and cold can both come out of it."
+      }
+     ]
+    },
+    {
+     "id": "phil01-l1-q1",
+     "type": "sort",
+     "prompt": "Here is the case for water. Sort each line: is it the claim, a reason for it, or neither?",
+     "groups": [
+      "The claim",
+      "A reason",
+      "Neither"
+     ],
+     "items": [
+      {
+       "text": "Everything is water at bottom.",
+       "group": 0,
+       "why": "This is the sentence that needs support."
+      },
+      {
+       "text": "All living things feed on what is moist.",
+       "group": 1,
+       "why": "Aristotle's first guess at why Thales chose water."
+      },
+      {
+       "text": "The seeds of living things are moist.",
+       "group": 1,
+       "why": "Aristotle's second guess: life starts from something wet."
+      },
+      {
+       "text": "One stuff can be ice, water and steam.",
+       "group": 1,
+       "why": "You saw this in the jar. It shows that one stuff can take very different looks."
+      },
+      {
+       "text": "Thales lived in the harbor city of Miletus.",
+       "group": 2,
+       "why": "True, and about the man. It gives the claim no support."
+      }
+     ],
+     "explanation": "A claim says what is so. A reason answers the question \"why should I believe that?\" A fact about the speaker does neither job.",
+     "equations": [
+      "idea-claim-reason",
+      "idea-one-stuff"
+     ]
+    },
+    {
+     "id": "phil01-l1-q2",
+     "type": "puzzle",
+     "kind": "concept",
+     "prompt": "Poseidon shakes the ground, or the Earth rocks on rough water. What does the second answer have that the first one lacks?",
+     "choices": [
+      "It says how the shaking happens, so others can test it",
+      "It is true",
+      "It proves that there are no gods",
+      "It is older"
+     ],
+     "answer": 0,
+     "explanation": "The first answer says who did it. The second says how it works, so anyone can look for the water or ask what holds it up. It was wrong about earthquakes, and it could be shown to be wrong.",
+     "equations": [
+      "idea-claim-reason"
+     ]
+    },
+    {
+     "id": "phil01-l1-i2",
+     "type": "intuition",
+     "title": "What holds up the Earth?",
+     "doing": "Tap Add a support a few times and read the question at the bottom. Then tap Take them all away, drag the Earth out of the middle and bring it back.",
+     "sim": {
+      "type": "hold-earth",
+      "params": {},
+      "controls": [
+       {
+        "type": "button",
+        "action": "add",
+        "label": "Add a support",
+        "primary": true
+       },
+       {
+        "type": "button",
+        "action": "free",
+        "label": "Take them all away"
+       }
+      ]
+     },
+     "geometry": {
+      "see": "Every support needs a support of its own, so the stack never answers the question. In the middle of the sky no side is nearer than any other. The Earth has no more reason to go one way than the opposite way, so nothing needs to be under it."
+     },
+     "toy": "Thales says the Earth rests on water like a floating log. The next question is what the water rests on. Aristotle asked exactly that.",
+     "what": "Anaximander, who came after Thales in the same city, takes the support away. The Earth is the same distance from every side, so it has no reason to go one way rather than another, and it stays.",
+     "measures": "Why the Earth does not fall, when everything we let go of does.",
+     "why": "Here you can watch one thinker answer another. The question stays, someone finds the weak point, and the next answer is built to avoid it. Everything in this app grows that way.",
+     "everyday": "Someone offers you two identical cookies and asks why you took the left one. If nothing sets them apart, no reason can favor the left one. Anaximander says the Earth is in that spot in every direction at once, so it stays put.",
+     "equationText": "If there is no reason to go one way rather than another, a thing stays where it is.",
+     "equationNote": "About 2,200 years later Leibniz gave the wider rule a name: the principle of sufficient reason, which says that nothing is so without a reason. You will meet him in Module 14.",
+     "names": [
+      {
+       "term": "regress",
+       "plain": "an answer that raises the same question again, and then again, without end"
+      }
+     ],
+     "sanity": [
+      {
+       "kind": "limit",
+       "ask": "Aristotle's objection: would the argument work for anything you put in the middle, even a flame?",
+       "answer": "It would have to, because a flame in the middle is also the same distance from every side. Fire rises all the same, so Aristotle decided that being in the middle cannot be the whole reason. He called the argument clever and untrue."
+      }
+     ]
+    },
+    {
+     "id": "phil01-l1-q3",
+     "type": "puzzle",
+     "kind": "target",
+     "prompt": "Put the Earth where, by Anaximander's argument, it needs nothing to hold it up.",
+     "hint": "Drag the Earth, then tap Check.",
+     "sim": {
+      "type": "hold-earth",
+      "params": {
+       "center": true,
+       "start": [
+        -0.45,
+        0.35
+       ]
+      },
+      "controls": [
+       {
+        "type": "button",
+        "action": "reset",
+        "label": "Start over"
+       }
+      ]
+     },
+     "goal": {
+      "key": "offset",
+      "target": 0,
+      "answerText": "the exact middle, 0 steps off"
+     },
+     "explanation": "In the middle every side is equally far, so nothing favors one direction. One step away the sides already differ, and the argument no longer applies.",
+     "equations": [
+      "idea-no-reason"
+     ]
+    },
+    {
+     "id": "phil01-l1-q4",
+     "type": "spot",
+     "prompt": "This is Thales's case with every step written out, even the one he never said. Tap the step that Aristotle attacks.",
+     "lines": [
+      {
+       "text": "The Earth stays where it is.",
+       "why": "This is the fact to explain. Nobody in this argument doubts it."
+      },
+      {
+       "text": "Heavy things stay up only when something holds them up.",
+       "why": "It fits everything we handle, from shelves to boats."
+      },
+      {
+       "text": "Water can hold up heavy things, such as logs and ships.",
+       "why": "Anyone at the harbor could see it."
+      },
+      {
+       "text": "Water needs nothing to hold it up.",
+       "why": "The gap. Water is heavy too, so by the second line it needs a support as much as the Earth does."
+      },
+      {
+       "text": "So the Earth stays up because it rests on water.",
+       "why": "The conclusion. It stands only if the line before it does."
+      }
+     ],
+     "answer": 3,
+     "explanation": "The fourth line breaks the second one. If heavy things need a support, so does water, and the question comes back one level lower.",
+     "equations": [
+      "idea-regress",
+      "idea-claim-reason"
+     ]
+    },
+    {
+     "id": "phil01-l1-q5",
+     "type": "puzzle",
+     "kind": "limiting-case",
+     "prompt": "Imagine the stack of supports goes down forever, each one resting on the next. What have you explained about why the Earth stays up?",
+     "choices": [
+      "Nothing yet: the whole stack still needs a reason to stay up",
+      "Everything: each thing has its support",
+      "Everything except the last support",
+      "Only why the water stays up"
+     ],
+     "answer": 0,
+     "explanation": "Each piece leans on the next, and nothing says why the stack as a whole does not fall. A longer stack is the same answer again. Anaximander changed the kind of answer.",
+     "equations": [
+      "idea-regress",
+      "idea-no-reason"
+     ]
+    },
+    {
+     "id": "phil01-l1-q6",
+     "type": "puzzle",
+     "kind": "scaling",
+     "prompt": "Suppose the whole Earth really floats on water. You drop a small lump of soil in a pond, then one ten times as heavy. What should happen?",
+     "choices": [
+      "Both should float",
+      "Both should sink, the heavy one faster",
+      "Only the small one should float",
+      "Only the heavy one should float"
+     ],
+     "answer": 0,
+     "explanation": "If the whole floats, its parts should float too, whatever their size. In fact both lumps sink, and Aristotle notes that the larger one goes down faster. The claim made a prediction, and the prediction failed.",
+     "equations": [
+      "idea-claim-reason"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phil01-l2",
+   "title": "Heraclitus and Parmenides: is change real?",
+   "summary": "A river that lasts by changing, and an argument that nothing changes",
+   "minutes": 8,
+   "hook": {
+    "image": "Ephesus, about 500 BCE. Heraclitus says that new water is always flowing over the people who step into a river. Not long after, in a Greek town in southern Italy, Parmenides puts together an argument that nothing ever changes at all.",
+    "wonder": "Your eyes say that everything changes. A careful argument says that nothing can. When the two disagree, which one do you trust?",
+    "relational": "Both answer the thinkers of Miletus, who took it for granted that one stuff can turn into many things. Heraclitus looks at the turning itself. Parmenides asks how anything could ever turn into something it was not."
+   },
+   "deepDive": {
+    "sections": [
+     {
+      "title": "What Heraclitus said about rivers",
+      "body": [
+       "The famous version, that you cannot step twice into the same river, comes from Plato, who wrote more than a century later. The Stanford Encyclopedia argues that only one of the river lines is in Heraclitus's own words. It says that other and other waters flow over those who step into the same rivers.",
+       "The difference matters. In Plato's version the river is a new river every time. In the older line the river is the same and the water is new. Heraclitus is telling us how a thing manages to last: by letting its parts go."
+      ]
+     },
+     {
+      "title": "Opposites in one thing",
+      "body": [
+       "Heraclitus liked to find opposites living together. Seawater is his example: it keeps fish alive and it harms people who drink it. The same water is pure for one and foul for the other.",
+       "The lesson is to ask \"for whom?\" and \"compared with what?\" before calling something simply good or bad. Much later, Protagoras and the Skeptics pressed that question a good deal harder."
+      ]
+     },
+     {
+      "title": "How strict was Parmenides?",
+      "body": [
+       "Parmenides wrote a poem. A young man rides a chariot to the halls of Night, where a goddess tells him two things: what must be true, and what people merely believe. The first part argues that whatever truly is has no beginning, no end, no gaps and no motion.",
+       "Then the poem goes on to describe the sky, the Moon and the birth of living things, which is odd if none of it is real. Scholars still disagree about why. Some say he denied that anything but one unchanging thing exists. Others say he was separating what must be so, and can be known for certain, from things that change and can only be guessed at.",
+       "This app uses the strict reading, because it is the one that Zeno defended and that Democritus had to answer."
+      ]
+     }
+    ],
+    "reading": [
+     {
+      "source": "Stanford Encyclopedia of Philosophy, Heraclitus",
+      "where": "Section 3.1: Flux, and Section 3.2: The Unity of Opposites",
+      "why": "Compares the versions of the river line and explains which one is likely his own.",
+      "url": "https://plato.stanford.edu/entries/heraclitus/"
+     },
+     {
+      "source": "Stanford Encyclopedia of Philosophy, Parmenides",
+      "where": "Section 2.3: The Way of Conviction, and Section 3 on the types of interpretation",
+      "why": "Walks through the argument in the poem and the main ways to read it.",
+      "url": "https://plato.stanford.edu/entries/parmenides/"
+     },
+     {
+      "source": "Stanford Encyclopedia of Philosophy, Principle of Sufficient Reason",
+      "where": "Section 5: The PSR before Spinoza and Leibniz",
+      "why": "Shows Anaximander and Parmenides using the same rule: nothing happens without a reason.",
+      "url": "https://plato.stanford.edu/entries/sufficient-reason/"
+     },
+     {
+      "source": "Bertrand Russell, A History of Western Philosophy",
+      "where": "Book One, Part I, Chapter IV: Heraclitus, and Chapter V: Parmenides",
+      "why": "The two views side by side in plain prose, with Russell's own objections."
+     }
+    ]
+   },
+   "steps": [
+    {
+     "id": "phil01-l2-i1",
+     "type": "intuition",
+     "title": "Step into the river twice",
+     "doing": "Tap the water to step in. Wait a moment and tap again. Then start over with the flow at 0.",
+     "sim": {
+      "type": "river",
+      "params": {
+       "flow": 2
+      },
+      "controls": [
+       {
+        "type": "slider",
+        "param": "flow",
+        "label": "Flow",
+        "min": 0,
+        "max": 5,
+        "step": 1
+       },
+       {
+        "type": "button",
+        "action": "reset",
+        "label": "Start over"
+       }
+      ]
+     },
+     "geometry": {
+      "see": "The banks stay and the river keeps its name, while the water under your foot is new. With the flow at 0 the water stays the same, and what you are standing in is a pond."
+     },
+     "toy": "A candle flame looks like one steady thing. It lasts only because new wax keeps burning. Stop the change and the flame is gone.",
+     "what": "Heraclitus says that some things stay the same by changing. New water all the time is what makes a river a river.",
+     "measures": "How a thing can last through time when the stuff it is made of does not.",
+     "why": "Thales asked what a thing is made of. Heraclitus looks at what the stuff is doing. For rivers, flames and living bodies, the pattern tells you more than the material.",
+     "everyday": "A sports team can replace every player over the years and still be the same team. The name, the colors and the rivalries carry on while the people come and go.",
+     "equationText": "A river stays the same river because its water keeps changing.",
+     "equationNote": "The well-known line about never stepping into the same river twice reaches us through Plato. The deep dive compares it with what Heraclitus seems to have written.",
+     "names": [
+      {
+       "term": "flux",
+       "plain": "constant change, the word most often tied to Heraclitus"
+      },
+      {
+       "term": "identity over time",
+       "plain": "being one and the same thing at two different moments"
+      }
+     ],
+     "sanity": [
+      {
+       "kind": "limit",
+       "ask": "With the flow at 0, the water under your foot is the same every time. Is it still a river?",
+       "answer": "No, it is a pond. Take the change away and the river itself is gone, which is Heraclitus's idea in one picture."
+      }
+     ]
+    },
+    {
+     "id": "phil01-l2-q1",
+     "type": "puzzle",
+     "kind": "concept",
+     "prompt": "Which of these lasts the way Heraclitus's river does?",
+     "choices": [
+      "A whirlpool in a stream",
+      "A coin in a drawer",
+      "A stone in a museum case",
+      "A photo in an album"
+     ],
+     "answer": 0,
+     "explanation": "A whirlpool is there only while water runs through it. The other three last because, as far as we can see, their parts stay put.",
+     "equations": [
+      "idea-flux"
+     ]
+    },
+    {
+     "id": "phil01-l2-q2",
+     "type": "puzzle",
+     "kind": "scaling",
+     "prompt": "A river swaps its water in minutes. A wooden bridge has 100 planks and gets one new plank a month. How does Heraclitus's idea fit the bridge?",
+     "choices": [
+      "It fits the same way, at a slower pace",
+      "It fails, because slow change is not change",
+      "It fails, because only water can flow",
+      "It fits for the first plank only"
+     ],
+     "answer": 0,
+     "explanation": "One plank a month replaces all 100 in a little over 8 years. The pace differs and the pattern is the same: the parts go and the bridge stays. Whether it is truly the same bridge is a question philosophers still argue about.",
+     "equations": [
+      "idea-flux"
+     ]
+    },
+    {
+     "id": "phil01-l2-i2",
+     "type": "intuition",
+     "title": "Follow the bread back in time",
+     "doing": "Drag the marker from now toward before, one stop at a time. See what each thing came from, and go all the way to the last stop.",
+     "sim": {
+      "type": "trace-back",
+      "params": {},
+      "controls": [
+       {
+        "type": "button",
+        "action": "back",
+        "label": "One step back",
+        "primary": true
+       },
+       {
+        "type": "button",
+        "action": "reset",
+        "label": "Back to now"
+       }
+      ]
+     },
+     "geometry": {
+      "see": "Each thing came from the thing before it, until the last stop. In nothing there is no stuff to build with, and no reason to begin at one moment and not at another."
+     },
+     "toy": "Picture an empty box that nothing can get into. Open it a year later and find a rabbit. You would never say that it came from nothing. You would look for the trick.",
+     "what": "Parmenides reasons from that one point. What is cannot have come from what is not, because nothing was there to come from. Real change would bring in something that was not there before, so real change cannot happen either.",
+     "measures": "What has to be true of anything that truly is, whatever our eyes tell us.",
+     "why": "The conclusion is hard to believe and the argument is hard to break. The thinkers after him had to say which step they rejected. In the next lesson Democritus finds one.",
+     "everyday": "Your keys are missing. It never crosses your mind that they stopped existing. You ask where they went, because you already trust that things do not turn into nothing.",
+     "equationText": "Nothing comes from nothing, so what is never came to be.",
+     "equationNote": "Parmenides also asks why a beginning would come at one moment and not a later one. That is Anaximander's rule again, no reason, no move, used on time instead of space.",
+     "names": [
+      {
+       "term": "What Is",
+       "plain": "Parmenides's name for whatever truly exists"
+      },
+      {
+       "term": "argument",
+       "plain": "steps laid out so that if you accept the first ones, you have to accept the last"
+      }
+     ],
+     "sanity": [
+      {
+       "kind": "limit",
+       "ask": "Take Parmenides at his word: nothing changes. What is going on as your eyes move along this line?",
+       "answer": "On the strict reading, your senses are misleading you, and only the argument can be trusted. That is a high price. Some scholars think he meant something milder: that changing things can be seen but never known for certain."
+      }
+     ]
+    },
+    {
+     "id": "phil01-l2-q3",
+     "type": "order",
+     "prompt": "Put Parmenides's argument in order, from the first step to the conclusion.",
+     "items": [
+      {
+       "text": "Suppose something new comes to be.",
+       "why": "Parmenides starts by supposing what he wants to rule out."
+      },
+      {
+       "text": "Then it was not there before, so it came from what is not.",
+       "why": "This spells out what \"new\" means."
+      },
+      {
+       "text": "But what is not is nothing, and nothing comes from nothing.",
+       "why": "The step that carries the weight."
+      },
+      {
+       "text": "So nothing new ever comes to be.",
+       "why": "The thing we supposed cannot happen."
+      },
+      {
+       "text": "Change always brings something new, so change is not real.",
+       "why": "The conclusion uses the line before it."
+      }
+     ],
+     "explanation": "Each line leans on the one before it. To escape the last line, you have to say which earlier line you reject.",
+     "equations": [
+      "idea-nothing",
+      "idea-no-change"
+     ]
+    },
+    {
+     "id": "phil01-l2-q4",
+     "type": "sort",
+     "prompt": "Who would say it, Heraclitus or Parmenides?",
+     "groups": [
+      "Heraclitus",
+      "Parmenides"
+     ],
+     "items": [
+      {
+       "text": "It lasts because its parts keep moving through it.",
+       "group": 0,
+       "why": "The river: the flow is what makes it a river."
+      },
+      {
+       "text": "What truly is was never born and will never die.",
+       "group": 1,
+       "why": "Being born would mean coming from what is not."
+      },
+      {
+       "text": "When your eyes and the argument disagree, go with the argument.",
+       "group": 1,
+       "why": "The eyes report change, and the argument rules it out."
+      },
+      {
+       "text": "Waking and sleeping, young and old: we pass from one to the other.",
+       "group": 0,
+       "why": "Opposites taking turns in one thing is one of his main themes."
+      },
+      {
+       "text": "Nothing can turn into what it is not.",
+       "group": 1,
+       "why": "Turning into something new needs something to come from nothing."
+      }
+     ],
+     "explanation": "Heraclitus takes change as the way things last. Parmenides takes lasting so strictly that change drops out.",
+     "equations": [
+      "idea-flux",
+      "idea-no-change"
+     ]
+    },
+    {
+     "id": "phil01-l2-q5",
+     "type": "spot",
+     "prompt": "Someone visits an old school and draws a conclusion. Tap the weak step.",
+     "lines": [
+      {
+       "text": "The school looks just as it did when I was a child.",
+       "why": "A report of how it looks. We can accept it."
+      },
+      {
+       "text": "I walked all around it and noticed nothing new.",
+       "why": "Also a report, and an honest one."
+      },
+      {
+       "text": "If I notice no change, then nothing has changed.",
+       "why": "The weak step. A river and a flame look steady too, while everything in them is moving."
+      },
+      {
+       "text": "So the school has not changed.",
+       "why": "It follows only from the line above, so it falls with it."
+      }
+     ],
+     "answer": 2,
+     "explanation": "The third line takes how a thing looks for how it is. Heraclitus and Parmenides agree on this much: a quick look is not enough.",
+     "equations": [
+      "idea-flux"
+     ]
+    },
+    {
+     "id": "phil01-l2-q6",
+     "type": "puzzle",
+     "kind": "limiting-case",
+     "prompt": "Suppose one single thing, one single time, really did pop up out of nothing. What would that do to Parmenides's argument?",
+     "choices": [
+      "Sink it, because it says this can never happen",
+      "Nothing, because one case is too few",
+      "Prove that rivers are real",
+      "Make it stronger"
+     ],
+     "answer": 0,
+     "explanation": "The argument rests on a claim about every case, so one real exception is enough to break it. An exception like that is called a counterexample. Socrates puts it to work in the next module.",
+     "equations": [
+      "idea-nothing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phil01-l3",
+   "title": "Zeno and Democritus: paradoxes and atoms",
+   "summary": "A race that seems never to end, and how atoms bring change back",
+   "minutes": 9,
+   "hook": {
+    "image": "Zeno of Elea sets up a race with one runner and a finish line. To finish, the runner must first reach the halfway point, then halfway through what is left, then halfway again. There is always another half, so how does anyone ever finish?",
+    "wonder": "You cross a room every day, so you know that something in the argument fails. Saying exactly what fails took more than 2,000 years.",
+    "relational": "Zeno is defending Parmenides. People found it absurd to say that nothing moves, so Zeno shows that believing in motion leads to absurdities too. Democritus, about a generation younger, takes them both seriously and finds a way to bring change back."
+   },
+   "deepDive": {
+    "sections": [
+     {
+      "title": "Achilles and the arrow",
+      "body": [
+       "The race against the tortoise is the halving argument with a moving finish line. Each time Achilles reaches the place where the tortoise was, it has moved on a little, so there is always another gap to close. The gaps shrink so fast that their total is finite, and at the end of that total Achilles draws level.",
+       "The arrow is a different puzzle. At any single instant a flying arrow fills exactly its own space and is not moving. If every instant is like that, when does it move? One modern reply is that speed never belonged to a single instant. It compares where the arrow is at nearby moments."
+      ]
+     },
+     {
+      "title": "Has the puzzle been solved?",
+      "body": [
+       "Aristotle gave the first full reply. Time can be cut in the same way as distance, so a runner has endlessly many bits of time for endlessly many bits of track. He added that a smooth run is not really made of separate half-runs. We can cut it wherever we like, and that is a different thing.",
+       "In the 1800s mathematicians, Cauchy among them, said exactly what it means for an endless sum to have a total. With that definition 1/2 + 1/4 + 1/8 and so on equals 1. Some philosophers still ask whether the arithmetic answers everything Zeno wanted to know, such as how anyone completes a list of tasks that has no last item."
+      ]
+     },
+     {
+      "title": "What Democritus says is real",
+      "body": [
+       "Leucippus came first and Democritus developed the system. Atoms differ in shape and size, there are endlessly many of them, and they move in an endless void. Aristotle explains the idea with letters: A and N differ in shape, AN and NA in order, and N and Z in position, since a Z is an N on its side.",
+       "Then comes a hard question. Democritus holds that sweet and bitter, hot and cold, and color belong to the way atoms affect us. In the atoms themselves there is only shape, size and place. If that is right, much of the world as we experience it is partly our own doing. Locke takes this up again in Module 14."
+      ]
+     }
+    ],
+    "reading": [
+     {
+      "source": "Stanford Encyclopedia of Philosophy, Zeno's Paradoxes",
+      "where": "Section 3.1: The Dichotomy, Section 3.2: Achilles and the Tortoise, and Section 3.3: The Arrow",
+      "why": "Each paradox with the ancient and the modern replies, and what is still debated.",
+      "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+     },
+     {
+      "source": "Aristotle, Physics",
+      "where": "Book 6, Part 2 and Part 9",
+      "why": "Part 9 is our main source for the paradoxes of motion. Part 2 holds the reply about cutting time and distance together.",
+      "url": "https://classics.mit.edu/Aristotle/physics.6.vi.html"
+     },
+     {
+      "source": "Stanford Encyclopedia of Philosophy, Democritus",
+      "where": "Section 2: Atomist Doctrine",
+      "why": "Atoms, the void, the comparison with letters and the debate over which argument the atomists were answering.",
+      "url": "https://plato.stanford.edu/entries/democritus/"
+     },
+     {
+      "source": "Aristotle, Metaphysics",
+      "where": "Book 1, Part 4",
+      "why": "The short passage that compares atoms with letters that differ in shape, order and position.",
+      "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+     },
+     {
+      "source": "Bertrand Russell, A History of Western Philosophy",
+      "where": "Book One, Part I, Chapter IX: The Atomists",
+      "why": "How the atomists set out to answer Parmenides, told in plain prose."
+     }
+    ]
+   },
+   "steps": [
+    {
+     "id": "phil01-l3-i1",
+     "type": "intuition",
+     "title": "Half, then half of what is left",
+     "doing": "Tap Walk half of what is left several times and watch the lower track. Then tap Run the whole way.",
+     "sim": {
+      "type": "zeno-runner",
+      "params": {
+       "length": 32
+      },
+      "controls": [
+       {
+        "type": "button",
+        "action": "half",
+        "label": "Walk half of what is left",
+        "primary": true
+       },
+       {
+        "type": "button",
+        "action": "run",
+        "label": "Run the whole way"
+       },
+       {
+        "type": "button",
+        "action": "reset",
+        "label": "Start over"
+       }
+      ]
+     },
+     "geometry": {
+      "see": "Blown up, what is left always looks like a whole new race, so the halving never ends. The steady runner passes every one of those marks and still arrives, because each half takes half as long as the one before."
+     },
+     "toy": "Cut a loaf in half and eat one piece. Cut what is left in half and eat one piece of that. You can go on for as long as you like, and you will never eat more than one loaf.",
+     "what": "Zeno argues in three steps. To finish, a runner has to complete endlessly many parts of the track. Nobody can complete endlessly many parts. So nobody ever finishes, and motion makes no sense.",
+     "measures": "Whether the everyday idea of motion holds together once you look closely at distance and time.",
+     "why": "Zeno shows a strong way to argue: take what the other side believes, follow it, and arrive somewhere absurd. He also forced people to work out what an endless sum means.",
+     "everyday": "You owe a friend 16 dollars and pay back half of what you owe each week: 8, then 4, then 2. The payments never quite end, and all of them together never pass 16 dollars.",
+     "equationText": "Endlessly many steps can add up to a finite whole: 1/2 + 1/4 + 1/8 and so on makes 1.",
+     "equationNote": "Aristotle's reply points the same way: the time can be cut just as the distance can, so there is a bit of time for every bit of track.",
+     "names": [
+      {
+       "term": "paradox",
+       "plain": "steps that all look right and lead to something you cannot accept"
+      },
+      {
+       "term": "reduction to absurdity",
+       "plain": "follow a claim until it leads to nonsense, then reject the claim (often called by its Latin name, reductio ad absurdum)"
+      },
+      {
+       "term": "the Dichotomy",
+       "plain": "the usual name for this paradox, from the Greek for cutting in two"
+      }
+     ],
+     "sanity": [
+      {
+       "kind": "scaling",
+       "ask": "Make the track 10 times as long and keep the same speed. Does Zeno's argument get stronger?",
+       "answer": "No. The halves are the same shares of a longer track. The run takes 10 times as long, and it still ends."
+      }
+     ]
+    },
+    {
+     "id": "phil01-l3-q1",
+     "type": "puzzle",
+     "kind": "target",
+     "prompt": "The track is 32 m long. Keep walking half of what is left until exactly 1 m is left.",
+     "hint": "Tap Check when the display says 1 m.",
+     "sim": {
+      "type": "zeno-runner",
+      "params": {
+       "length": 32
+      },
+      "controls": [
+       {
+        "type": "button",
+        "action": "half",
+        "label": "Walk half of what is left",
+        "primary": true
+       },
+       {
+        "type": "button",
+        "action": "reset",
+        "label": "Start over"
+       }
+      ]
+     },
+     "goal": {
+      "key": "left",
+      "target": 1,
+      "answerText": "1 m left, after 5 halves"
+     },
+     "explanation": "32, 16, 8, 4, 2, 1: five halves. Five more would leave about 3 cm, and there would still be a half to walk.",
+     "equations": [
+      "idea-halves"
+     ]
+    },
+    {
+     "id": "phil01-l3-q2",
+     "type": "spot",
+     "prompt": "Runners do finish, so one step must fail. Tap the step that the endless sum breaks.",
+     "lines": [
+      {
+       "text": "To finish, the runner must first reach the halfway point.",
+       "why": "True of any distance."
+      },
+      {
+       "text": "Half of what is left always remains, and it has a halfway point too.",
+       "why": "True. You can always cut again."
+      },
+      {
+       "text": "So the run has endlessly many parts.",
+       "why": "This follows from the line above it."
+      },
+      {
+       "text": "Endlessly many parts must take endless time.",
+       "why": "The weak step. The times shrink along with the parts, and together they add up to one ordinary run."
+      },
+      {
+       "text": "So the runner never finishes.",
+       "why": "It follows only if the line above holds."
+      }
+     ],
+     "answer": 3,
+     "explanation": "Each part takes half as long as the one before, so the times add up the way 1/2 + 1/4 + 1/8 does. The number of parts has no end and their total does.",
+     "equations": [
+      "idea-halves",
+      "idea-endless-sum"
+     ]
+    },
+    {
+     "id": "phil01-l3-q3",
+     "type": "puzzle",
+     "kind": "concept",
+     "prompt": "Achilles runs 10 m every second. A tortoise crawls 1 m every second and starts 90 m ahead. Zeno says Achilles never catches it. When does he?",
+     "hint": "How many meters does Achilles gain each second?",
+     "choices": [
+      "After 10 seconds",
+      "After 9 seconds",
+      "After 90 seconds",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Achilles gains 9 m every second, so a 90 m lead is gone after 10 seconds, at the 100 m mark. Zeno cuts those 10 seconds into 9, then 0.9, then 0.09 and so on. The pieces never end, and they add up to 10.",
+     "equations": [
+      "idea-endless-sum"
+     ]
+    },
+    {
+     "id": "phil01-l3-q4",
+     "type": "puzzle",
+     "kind": "scaling",
+     "prompt": "A steady runner needs 8 seconds for the whole track, all the endless halves included. Now double the track and keep the speed. How long do all the halves take?",
+     "choices": [
+      "16 seconds",
+      "8 seconds",
+      "32 seconds",
+      "Forever"
+     ],
+     "answer": 0,
+     "explanation": "The halves now take 8 s, 4 s, 2 s, 1 s and so on, which adds up to 16 s. Every half doubled, so the total doubled. The number of halves is endless on both tracks, and it never mattered.",
+     "equations": [
+      "idea-endless-sum"
+     ]
+    },
+    {
+     "id": "phil01-l3-i2",
+     "type": "intuition",
+     "title": "The same atoms, another word",
+     "doing": "Tap two letters to trade their places and see which words you can make. Then turn off the empty space and try again.",
+     "sim": {
+      "type": "atom-letters",
+      "params": {},
+      "controls": [
+       {
+        "type": "toggle",
+        "param": "void",
+        "label": "Empty space between the atoms"
+       },
+       {
+        "type": "button",
+        "action": "reset",
+        "label": "Start over"
+       }
+      ]
+     },
+     "geometry": {
+      "see": "TEA, EAT and ATE are different words made of the same three letters. No letter was added and none was lost. Without empty space around them, none of the letters could move at all."
+     },
+     "toy": "Take apart a toy house and build a car from the same bricks. The house is gone, the car is new, and every brick is just as it was.",
+     "what": "Democritus, building on Leucippus, says that only two things are real: atoms, and the empty space they move in. Atoms never begin, never end and never change inside. Everything we see is atoms coming together and coming apart.",
+     "measures": "How things can change even though nothing comes from nothing.",
+     "why": "It gives each side its due. Parmenides is right about the atoms, which never come to be. Heraclitus is right about the things made of them, which change all the time.",
+     "everyday": "Sand becomes a castle, and the tide turns it back into a beach. Nobody thinks that new sand was made when the castle went up.",
+     "equationText": "Atoms and empty space are all there is. Change is atoms changing places.",
+     "equationNote": "These atoms came from an argument, with no experiment behind them. What we call atoms today do have parts, so the name was given a little early.",
+     "names": [
+      {
+       "term": "atom",
+       "plain": "from the Greek for uncuttable: a smallest bit with no parts to separate"
+      },
+      {
+       "term": "the void",
+       "plain": "empty space, which Democritus counts as real even though nothing is in it"
+      }
+     ],
+     "sanity": [
+      {
+       "kind": "limit",
+       "ask": "What would happen if there were no empty space at all?",
+       "answer": "The atoms would be packed solid and none could move, as you saw with the letters. So the atomists had to say that the void is real, although that sounds like saying that nothing exists. This is the step of Parmenides that they reject."
+      }
+     ]
+    },
+    {
+     "id": "phil01-l3-q5",
+     "type": "puzzle",
+     "kind": "target",
+     "prompt": "Rearrange the atoms so that TEA becomes EAT.",
+     "hint": "Tap one letter, then the letter it should trade places with. Then tap Check.",
+     "sim": {
+      "type": "atom-letters",
+      "params": {
+       "target": "EAT"
+      },
+      "controls": [
+       {
+        "type": "button",
+        "action": "reset",
+        "label": "Start over"
+       }
+      ]
+     },
+     "goal": {
+      "key": "inPlace",
+      "target": 3,
+      "answerText": "EAT, with 3 letters in place"
+     },
+     "explanation": "The same three atoms in a new order make a new thing. Aristotle explains atoms this way too: like letters, they can differ in shape, order and position.",
+     "equations": [
+      "idea-atoms"
+     ]
+    },
+    {
+     "id": "phil01-l3-q6",
+     "type": "sort",
+     "prompt": "Democritus takes something from each side and adds something new. Where does each idea come from?",
+     "groups": [
+      "Parmenides",
+      "Heraclitus",
+      "New here"
+     ],
+     "items": [
+      {
+       "text": "What is basic never comes to be and never passes away.",
+       "group": 0,
+       "why": "Parmenides said it of What Is. Democritus says it of atoms."
+      },
+      {
+       "text": "Nothing comes from nothing.",
+       "group": 0,
+       "why": "The point the whole argument of Parmenides rests on."
+      },
+      {
+       "text": "The things we see around us are always changing.",
+       "group": 1,
+       "why": "The river, now explained by atoms on the move."
+      },
+      {
+       "text": "Empty space is real.",
+       "group": 2,
+       "why": "Atoms need room to move, so the atomists count the void as real."
+      },
+      {
+       "text": "The basic things are endlessly many.",
+       "group": 2,
+       "why": "Parmenides allowed only one. With many atoms there is something to rearrange."
+      }
+     ],
+     "explanation": "A good answer to an old quarrel often keeps what each side got right. The price here is a strange new claim: that empty space is something real.",
+     "equations": [
+      "idea-atoms",
+      "idea-nothing",
+      "idea-flux"
+     ]
+    },
+    {
+     "id": "phil01-l3-q7",
+     "type": "puzzle",
+     "kind": "limiting-case",
+     "prompt": "Cut a piece of cheese in half, then in half again, and keep going. What happens in the end, according to Democritus?",
+     "choices": [
+      "You reach an atom, and the cutting stops",
+      "You can go on forever",
+      "The cheese turns into nothing",
+      "The cheese turns into water"
+     ],
+     "answer": 0,
+     "explanation": "An atom has no parts to separate. Zeno's halving needs every piece to have halves, and here is a piece that has none. Scholars disagree about whether the atomists had Zeno in mind or only Parmenides.",
+     "equations": [
+      "idea-atoms",
+      "idea-halves"
+     ]
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "passMark": 0.75,
+  "minutes": 12,
+  "questions": [
+   {
+    "id": "phil01-exam-1",
+    "type": "order",
+    "prompt": "Put these thinkers in order of time, the earliest first.",
+    "items": [
+     {
+      "text": "Thales",
+      "why": "Active in the early 500s BCE, in Miletus."
+     },
+     {
+      "text": "Heraclitus",
+      "why": "Active around 500 BCE, in Ephesus."
+     },
+     {
+      "text": "Parmenides",
+      "why": "Active in the early 400s BCE, in Elea."
+     },
+     {
+      "text": "Zeno",
+      "why": "Born around 490 BCE, in Elea."
+     },
+     {
+      "text": "Democritus",
+      "why": "Born around 460 BCE."
+     }
+    ],
+    "accept": [
+     [
+      0,
+      2,
+      1,
+      3,
+      4
+     ]
+    ],
+    "explanation": "Heraclitus and Parmenides lived so close in time that either may come first here. The questions follow the same order: what is it all made of, does it change, can it move, and how do atoms settle the matter.",
+    "equations": [
+     "idea-one-stuff",
+     "idea-flux",
+     "idea-no-change",
+     "idea-atoms"
+    ]
+   },
+   {
+    "id": "phil01-exam-2",
+    "type": "sort",
+    "prompt": "Anaximander says: \"The Earth needs nothing to hold it up, because it is the same distance from every side.\" Sort the lines.",
+    "groups": [
+     "The claim",
+     "The stated reason",
+     "Needed, not said"
+    ],
+    "items": [
+     {
+      "text": "The Earth needs nothing to hold it up.",
+      "group": 0,
+      "why": "The part before \"because\" is what we are asked to accept."
+     },
+     {
+      "text": "The Earth is the same distance from every side.",
+      "group": 1,
+      "why": "The part after \"because\" is the support."
+     },
+     {
+      "text": "A thing moves only if it has a reason to go one way.",
+      "group": 2,
+      "why": "Without this rule, equal distance would tell us nothing about moving."
+     },
+     {
+      "text": "Apart from distance, no direction is special.",
+      "group": 2,
+      "why": "Aristotle attacks here. For him, down is where earth belongs and up is where fire belongs."
+     }
+    ],
+    "explanation": "Two unspoken steps hold this short argument up. Finding them shows you where an opponent will push.",
+    "equations": [
+     "idea-claim-reason",
+     "idea-no-reason"
+    ]
+   },
+   {
+    "id": "phil01-exam-3",
+    "type": "spot",
+    "prompt": "Anaximenes, the third thinker from Miletus, chose air. Accept what he says about squeezing air. Which step is weak?",
+    "lines": [
+     {
+      "text": "Squeezed air becomes wind and then cloud.",
+      "why": "We accepted this for the sake of argument."
+     },
+     {
+      "text": "Squeezed further, it becomes water, then earth, then stone.",
+      "why": "Accepted as well."
+     },
+     {
+      "text": "So air can become many of the things we see.",
+      "why": "This follows from the first two lines."
+     },
+     {
+      "text": "Whatever can become many things is what everything is made of.",
+      "why": "The weak step. Thales could say the same of water, and they cannot both be right."
+     },
+     {
+      "text": "So everything is made of air.",
+      "why": "It stands only if the line above does."
+     }
+    ],
+    "answer": 3,
+    "explanation": "A step that would prove two rival answers at once proves neither. Trying a rule on a rival case is a quick way to test it.",
+    "equations": [
+     "idea-one-stuff",
+     "idea-claim-reason"
+    ]
+   },
+   {
+    "id": "phil01-exam-4",
+    "type": "puzzle",
+    "kind": "concept",
+    "prompt": "Which sentence is closest to what Heraclitus means by the river?",
+    "choices": [
+     "It stays the same river because its water keeps changing",
+     "There are no rivers, because everything changes",
+     "The river only seems to flow",
+     "Everything is made of water"
+    ],
+    "answer": 0,
+    "explanation": "The river lasts through its change. The second choice drops the lasting, the third sounds like Parmenides and the fourth is Thales.",
+    "equations": [
+     "idea-flux"
+    ]
+   },
+   {
+    "id": "phil01-exam-5",
+    "type": "puzzle",
+    "kind": "limiting-case",
+    "prompt": "Go back in time as far as you like. When did What Is begin, according to Parmenides?",
+    "choices": [
+     "It never began",
+     "When the first change happened",
+     "When something came from nothing",
+     "When water first appeared"
+    ],
+    "answer": 0,
+    "explanation": "A beginning would mean coming from what is not, and nothing comes from nothing. However far back you go, What Is is already there.",
+    "equations": [
+     "idea-nothing"
+    ]
+   },
+   {
+    "id": "phil01-exam-6",
+    "type": "puzzle",
+    "kind": "scaling",
+    "prompt": "On a 32 m track, 5 halves leave 1 m. How many halves leave 1 m on a track twice as long?",
+    "choices": [
+     "6",
+     "10",
+     "5",
+     "64"
+    ],
+    "answer": 0,
+    "explanation": "64, 32, 16, 8, 4, 2, 1: six halves. Doubling the track adds one half, because the first half of the new track leaves you with the old one.",
+    "equations": [
+     "idea-halves"
+    ]
+   },
+   {
+    "id": "phil01-exam-7",
+    "type": "order",
+    "prompt": "Put Democritus's answer to Parmenides in order, from what he grants to what he concludes.",
+    "items": [
+     {
+      "text": "Grant Parmenides this much: nothing comes from nothing.",
+      "why": "Democritus starts from common ground."
+     },
+     {
+      "text": "So the basic bits of the world never begin and never end.",
+      "why": "The bits take over the role of What Is."
+     },
+     {
+      "text": "Yet the things made of those bits plainly change.",
+      "why": "Heraclitus's side of the matter."
+     },
+     {
+      "text": "So change must be those same bits changing places.",
+      "why": "The only kind of change that makes nothing new."
+     },
+     {
+      "text": "To change places they need room, so empty space is real.",
+      "why": "The new and surprising conclusion."
+     }
+    ],
+    "explanation": "Democritus keeps the first step of Parmenides and escapes the conclusion by adding many bits and an empty space for them to move in.",
+    "equations": [
+     "idea-nothing",
+     "idea-atoms"
+    ]
+   },
+   {
+    "id": "phil01-exam-8",
+    "type": "puzzle",
+    "kind": "concept",
+    "prompt": "Why did Zeno build his paradoxes?",
+    "choices": [
+     "To defend Parmenides by showing that belief in motion leads to absurdities",
+     "To show that everything flows, as Heraclitus said",
+     "To prove that atoms exist",
+     "To teach runners to pace themselves"
+    ],
+    "answer": 0,
+    "explanation": "People called Parmenides absurd for denying motion. Zeno answers that the other side has absurdities of its own.",
+    "equations": [
+     "idea-halves",
+     "idea-no-change"
+    ]
+   }
+  ]
+ }
+}

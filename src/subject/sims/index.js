@@ -17,12 +17,18 @@
  * A model sets state.changed = true when its output changes.
  * Shared drawing helpers (grid, axes, arrows, readouts) live in src/utils/draw.js.
  */
-import motionGraph from './motionGraph.js'
-import vectorAdd from './vectorAdd.js'
-import projectile from './projectile.js'
+import oneStuff from './oneStuff.js'
+import holdEarth from './holdEarth.js'
+import river from './river.js'
+import traceBack from './traceBack.js'
+import zenoRunner from './zenoRunner.js'
+import atomLetters from './atomLetters.js'
 
 export const SIMS = {
-  'motion-graph': motionGraph,
-  'vector-add': vectorAdd,
-  projectile,
+  'one-stuff': oneStuff,
+  'hold-earth': holdEarth,
+  river,
+  'trace-back': traceBack,
+  'zeno-runner': zenoRunner,
+  'atom-letters': atomLetters,
 }
