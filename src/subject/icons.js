@@ -5,13 +5,13 @@
  *
  * The Home Screen icon and favicon are image files in public/ (see NEW_SUBJECT.md).
  */
-import { Atom, Sigma, Wand2 } from 'lucide-react'
+import { Landmark, ScrollText, Wrench } from 'lucide-react'
 
 /** Spins on the loading screen while saved progress opens. */
-export const AppIcon = Atom
+export const AppIcon = Landmark
 
-/** The reference sheet: its bottom tab and the header button inside lessons and exams. */
-export const ReferenceIcon = Sigma
+/** The idea sheet: its bottom tab and the header button inside lessons and exams. */
+export const ReferenceIcon = ScrollText
 
-/** The skills refresher tab (Math moves) and its hint cards. */
-export const SkillsIcon = Wand2
+/** The Thinking tools tab and its hint cards. */
+export const SkillsIcon = Wrench

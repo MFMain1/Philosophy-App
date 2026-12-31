@@ -1,9 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#0b1020"/>
-  <g fill="none" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M256 176 C 212 146 154 138 106 146 V 366 C 154 358 212 366 256 398" stroke="#22d3ee"/>
-    <path d="M256 176 C 300 146 358 138 406 146 V 366 C 358 358 300 366 256 398" stroke="#a78bfa"/>
-    <path d="M256 176 V 398" stroke="#f472b6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" overflow="visible">
+  <defs>
+    <radialGradient id="paper" gradientUnits="userSpaceOnUse" cx="256" cy="230" r="380">
+      <stop offset="0" stop-color="#f8ecd2"/>
+      <stop offset="1" stop-color="#e6d0a4"/>
+    </radialGradient>
+  </defs>
+  <!-- The paper runs past the edges, so every icon shape is filled to its corners. -->
+  <rect x="-128" y="-128" width="768" height="768" fill="url(#paper)"/>
+  <g fill="#2a1a0e">
+    <rect x="122" y="98" width="268" height="36" rx="5"/>
+    <path d="M144 146 H368 C364 170 344 184 322 186 H190 C168 184 148 170 144 146 Z"/>
+    <path d="M190 194 H322 L334 374 H178 Z"/>
+    <rect x="150" y="382" width="212" height="28" rx="5"/>
   </g>
-  <circle cx="256" cy="110" r="28" fill="#fbbf24"/>
+  <g stroke="#f3e4c4" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M222 214 L216 356"/>
+    <path d="M256 214 V356"/>
+    <path d="M290 214 L296 356"/>
+  </g>
+  <rect x="122" y="424" width="268" height="20" rx="5" fill="#c8432a"/>
 </svg>
