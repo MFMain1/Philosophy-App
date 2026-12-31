@@ -39,6 +39,7 @@ src/subject/                   THE SUBJECT (change these for a new app)
     curriculum.json            phases and module slots (the roadmap on the Path tab)
     modules/*.json             lessons, reference sheet entries and the module exam, auto-loaded
     exams/phaseN.json          end-of-phase exams, auto-loaded
+    practice.json              skills for timed practice (optional, see "Timed practice")
     mathMoves.json             skills refreshers that guided steps point to (the Math moves tab)
 public/                        favicon.svg and the PNG install icons made from it
 
@@ -63,7 +64,8 @@ engine.json, CHANGELOG.md      the engine version and what each version changed
 
 - Identity: `id` (the storage key, unique per app because all apps on one GitHub Pages site share storage space), `name`, `shortName` (under the Home Screen icon), `description`, `tagline`.
 - Look: `theme.background` and `theme.phaseColors`. The accent color is in `src/subject/theme.css`, which lists ready-made palettes. Optional `theme.simColors` and `theme.diagramColors` restyle the simulation canvas and the reference sheet diagrams; leave them out to keep the default colors.
-- Words on screen: `labels.reference` (what the reference sheet is called: Equations, Key ideas, Rules, Glossary), `labels.skills` (the Math moves tab, or `enabled: false` to hide it), `labels.module` (the field names on the Path tab).
+- Words on screen: `labels.reference` (what the reference sheet is called: Equations, Key ideas, Rules, Glossary), `labels.skills` (the Math moves tab, or `enabled: false` to hide it; optional `why` renames the reason on each refresher), `labels.module` (the field names on the Path tab), optional `labels.questions` (the names above `sort`, `order` and `spot` questions, for example `{ "sort": "Sort the claims" }`).
+- Timed practice: `practice.enabled` turns the sprint on (off by default) and `practice.seconds` sets its length.
 - Teaching styles: `teaching.hook`, `teaching.picture`, `teaching.explain`, `teaching.sanity` hold the names and section titles of the four card types. The default follows the physics app (Carlo Rovelli hook, Newton Principia picture, Feynman plain words, Feynman sanity checks).
 - Content rules: `rules` sets what `npm run check` enforces: derivation minimums by phase, exam sizes, entries per lesson, required sanity checks, the opening story length, deep dive size, and banned words.
 
@@ -99,13 +101,13 @@ Unfinished work: there is one resume point, for a lesson, a review or an exam. I
 
 ## Adding a module
 
-1. Create `src/subject/data/modules/moduleNN_short_name.json` with `"id": "moduleNN"` matching a slot in `src/subject/data/curriculum.json`. The sample `module01_sample.json` shows every field in use.
-2. Module `equations[]` (the reference sheet): `{ "id", "lesson", "name", "tex", "meaning", "diagram" }`, plus `derivedIn` (a step id) for an entry the learner derives. `meaning` is one line (`rules.meaningMax` characters); `diagram` is a key in `src/subject/diagrams/index.js`.
+1. Create `src/subject/data/modules/moduleNN_short_name.json` with `"id": "moduleNN"` matching a slot in `src/subject/data/curriculum.json`. The sample `module01_sample.json` shows every field in use; its ids start with `sample`, so playing it never marks a real Module 1 as done.
+2. Module `equations[]` (the reference sheet): `{ "id", "lesson", "name", "tex", "meaning", "diagram" }`, plus `derivedIn` (a step id) for an entry the learner derives. `meaning` is one line (`rules.meaningMax` characters); `diagram` is a key in `src/subject/diagrams/index.js`. An idea in words has `text` in place of `tex` (see "Plain words in place of formulas").
 3. Lesson `hook`: `{ "image", "wonder", "relational" }`. The image is the story (`rules.hookMaxSentences` sentences at most). No `$math$`.
 4. Lesson `deepDive`: `{ "sections": [{ "title", "body": [paragraphs] }], "reading": [{ "source", "where", "why", "url" }] }`. `where` names the chapter or section; `url` (https) is optional.
 5. Step types:
-   - `intuition` (plays as the picture card, then the explain card). Picture fields, no `$math$`: `title`, `doing` (what to try), `sim`, `geometry` `{ "see" }`. Explain fields: `what`, `measures`, `why`, `everyday` (required), optional `toy`, `equation`, `equationNote`, `names` (`[{ "term", "plain" }]`) and `sanity` (a list, required when there is an equation).
-   - Graded questions: any type registered in `src/questions/` (today `drill` and `puzzle`, described in `src/questions/drill.js` and `src/questions/puzzle.js`).
+   - `intuition` (plays as the picture card, then the explain card). Picture fields, no `$math$`: `title`, `doing` (what to try), `sim`, `geometry` `{ "see" }`. Explain fields: `what`, `measures`, `why`, `everyday` (required), optional `toy`, `equation` (or `equationText`), `equationNote`, `names` (`[{ "term", "plain" }]`) and `sanity` (a list, required when there is an equation).
+   - Graded questions: any type registered in `src/questions/` (today `drill`, `puzzle`, `sort`, `order` and `spot`; each file there describes its JSON). See "Question types" below.
    - A sanity check is `{ "kind": "limit" | "scaling", "ask", "answer" }`. The answer stays hidden until the learner taps.
 6. Strategy coaching: a keypad drill needs a `plan` (when `rules.keypadNeedsPlan` is on): `find`, `known` (list), `pick` (at least three `{ "eq", "use", "why" }` with `use` true, false or `"alt"`; at least one true and one false) and `strategy` (at least two steps). Picks may only use entries from this lesson or earlier.
    - Derivation first: `plan.derive` `{ "prompt", "choices", "answer", "steps" (TeX lines), "result" (TeX), "explanation" }`.
@@ -113,14 +115,86 @@ Unfinished work: there is one resume point, for a lesson, a review or an exam. I
    - Number steps (lessons): `plan.numbers`, a list of `{ "ask", "answer", "unit", "line", "hint", "why" }` with optional `setup`, `move`, `accept`, `tolerance`, or `choices`. Stop one step short of the final answer.
    - Exam questions carry no moves or number steps.
 7. Difficulty: `rules.ramp` sets the minimum derivation-first questions per lesson, module and exam for each phase.
-8. Module `exam`: `{ "passMark", "minutes", "questions": [...] }` with at least `rules.moduleExamMin` questions. Each phase with written modules needs `src/subject/data/exams/phaseN.json` (`{ "id", "phase", "passMark", "minutes", "questions" }`) with at least `rules.phaseExamPerModule` questions per written module, each tagged `"module"`.
-9. Every step id is unique across all modules (it is the spaced-repetition key). `<lessonId>-hook` and `<stepId>-math` are reserved. Never rename a graded id once it has shipped, or saved progress for it is lost.
-10. Inline math goes between `$...$`; backslashes are doubled in JSON (`\\frac`).
-11. Run `npm run check`, fix anything it lists, then `npm run build`.
+8. Fresh numbers (optional, keypad and choice questions): a `fresh` block turns a question into a pattern. The app draws new numbers every time it is asked: in each review, on a second look after a miss, when a lesson is repeated and when an exam is retaken. Closing the app keeps the numbers. The id stays the same, so spaced review schedules the skill.
+
+   ```json
+   {
+     "id": "m01-l1-d9",
+     "type": "drill",
+     "fresh": {
+       "numbers": { "a": [12, 89], "b": { "from": 10, "to": 90, "step": 10 }, "c": { "oneOf": [5, 25, 50] } },
+       "let": { "sum": "a + b" },
+       "where": ["a % 10 != 0", "sum < 100"]
+     },
+     "prompt": "What is {{a}} + {{b}}?",
+     "answer": "{{sum}}",
+     "shortcut": "Tens first: {{a - a % 10 + b}}, then {{a % 10}} more is {{sum}}."
+   }
+   ```
+
+   `numbers` lists what is drawn, `let` works out further values in order, and `where` lists rules every draw has to meet, so the answer always comes out clean. Any text in the question, its plan and its sanity check can hold `{{expression}}`, or `{{expression:2}}` for two decimals. Derivations (`plan.derive`) stay as written. Expressions know `+ - * / % ^`, comparisons, `&&`, `||`, brackets and `abs min max floor ceil round sqrt gcd`. The content check draws 300 problems from each pattern and reports any that break a rule, do not fit the keypad or repeat too often. The code is `src/utils/fresh.js`; `sample-l1-f1` in the sample module is a worked example.
+9. Module `exam`: `{ "passMark", "minutes", "questions": [...] }` with at least `rules.moduleExamMin` questions. Each phase with written modules needs `src/subject/data/exams/phaseN.json` (`{ "id", "phase", "passMark", "minutes", "questions" }`) with at least `rules.phaseExamPerModule` questions per written module, each tagged `"module"`.
+10. Every step id is unique across all modules (it is the spaced-repetition key). `<lessonId>-hook` and `<stepId>-math` are reserved. Never rename a graded id once it has shipped, or saved progress for it is lost.
+11. Inline math goes between `$...$`; backslashes are doubled in JSON (`\\frac`).
+12. Run `npm run check`, fix anything it lists, then `npm run build`.
+
+## Timed practice
+
+For a subject that needs speed as well as understanding, set `practice: { enabled: true, seconds: 120 }` in the config and list the skills in `src/subject/data/practice.json`. Home then shows a sprint: fresh problems from every open skill, mixed, until the time is up. A right answer moves straight on. A miss stops the clock and shows the answer and the method. The sprint picks more often the skills that are new, slow or missed, and never the same one twice in a row. It leaves an unfinished lesson alone, and closing it early keeps the answers so far.
+
+```json
+{
+  "skills": [
+    {
+      "id": "add-two-digits",
+      "name": "Adding two digits",
+      "lesson": "m01-l1",
+      "par": 6,
+      "problems": [{ "fresh": { ... }, "prompt": "{{a}} + {{b}}", "answer": "{{sum}}", "shortcut": "..." }]
+    }
+  ]
+}
+```
+
+- `id` names the skill in the saved speed record, so never rename one that has shipped.
+- `lesson` (optional): the skill opens when that lesson is finished. Without it, the skill is open from the start.
+- `par`: the seconds a practiced answer takes.
+- `check` (optional, next to `skills`): `{ "skills": [ids in order] }`, about 20 of them, repeats allowed. It turns on the skill check, described below.
+- `problems`: one or more patterns with fresh numbers, written like a keypad or choice question without an id or a plan.
+
+The skill check asks the same skills in the same order every time, with new numbers, no time limit and no feedback until the end. Home offers it before the first lesson and again when a phase is finished, and the Progress tab can start it any time. It counts only when it is finished. The first check is never dropped from the history.
+
+The Progress tab shows the first and the latest check, then every practiced skill: typical seconds per right answer now and on the first day, accuracy over the last answers, and a chart by day. A speed target (`par`) appears only at 9 of 10 right, so accuracy comes first.
+
+Each sprint and check adds one entry to the history with the speed and accuracy of every skill in it (`src/utils/speed.js`). The save keeps its shape, and an older version of the app ignores the extra field.
+
+## Question types
+
+| Type | The learner | Good for |
+|---|---|---|
+| `drill` | types a number on the keypad, or picks a choice | calculations |
+| `puzzle` | reaches a goal in a simulation, matches a graph, or picks a choice | intuition and sanity checks |
+| `sort` | puts every line in a group: `groups` (2 to 4 names) and `items` (3 to 8 of `{ "text", "group", "why" }`) | the parts of an argument, or what a problem gives, wants and does not need |
+| `order` | taps the lines in order: `items` (3 to 7 of `{ "text", "why" }`, listed in the right order) | the steps of an argument or a process, events in time |
+| `spot` | taps the one line that fails: `lines` (3 to 7 of `{ "text", "why" }`) and `answer` | the weak step, the error, the risk |
+
+`sort`, `order` and `spot` need no keyboard and no dragging. A question counts as right when every line is right. After checking, every line shows its `why`, also in the exam review. The app shuffles the lines of `sort` and `order`; `spot` keeps them as written. When more than one order is right, list the others in `accept`, for example `"accept": [[1, 0, 2, 3]]` when the first two can trade places. The sample module has one of each.
+
+## Plain words in place of formulas
+
+Fields that hold a formula have a twin for a subject taught in words. Use one or the other. Plain text wraps on the phone and may hold `$inline math$`.
+
+| Where | Formula (TeX) | Plain words |
+|---|---|---|
+| Reference sheet entry | `tex` | `text` |
+| Explain card | `equation` | `equationText` |
+| Skills refresher in `mathMoves.json` | `rule`, `example` | `ruleText`, `exampleText` (a list of lines) |
+
+Keep an entry to a sentence or two: it stays on screen above every question that uses it.
 
 ## Adding a question type
 
-Question formats are plug-ins, so a subject can add its own (flashcards, short written answers, put events in order, match pairs) without touching the lesson engine. They are part of the engine, so add one in the template and copy it into the app; apps that do not use it are not affected. A type is three pieces:
+Question formats are plug-ins, so a subject can add its own (flashcards, short written answers, match pairs) without touching the lesson engine. They are part of the engine, so add one in the template and copy it into the app; apps that do not use it are not affected. A type is three pieces:
 
 1. A rules file, `src/questions/<type>.js`, plain JavaScript (the content check loads it in Node):
 
@@ -136,9 +210,9 @@ Question formats are plug-ins, so a subject can add its own (flashcards, short w
    }
    ```
 
-2. A card component in `src/components/steps/` that shows the question and reports the answer. It gets `{ step, exam, onAnswer, onContinue, xpFor, getPausedMs, chipPrefix, note, aside, work }`. Call `onAnswer({ correct, seconds, response, xp })` once when the learner commits (use `xpFor({ correct, seconds, type })` for `xp`, or 0 in an exam), and `onContinue()` when they tap Continue after the feedback. In an exam (`exam: true`) lock the answer in and show no feedback. Build it from `StepFrame`, `StepChip`, `PrimaryButton` and `Feedback` in `StepFrame.jsx` so it matches the layout.
+2. A card component in `src/components/steps/` that shows the question and reports the answer. It gets `{ step, exam, onAnswer, onContinue, xpFor, getPausedMs, chipPrefix, note, aside, work, saved, onProgress }`. Call `onAnswer({ correct, seconds, response, xp })` once when the learner commits (use `xpFor({ correct, seconds, type })` for `xp`, or 0 in an exam), and `onContinue()` when they tap Continue after the feedback. In an exam (`exam: true`) lock the answer in and show no feedback. Build it from `StepFrame`, `StepChip`, `PrimaryButton` and `Feedback` in `StepFrame.jsx` so it matches the layout. A type answered in several taps reports its half-done answer with `useReport(place, onProgress)` and starts from `saved`, so closing the app keeps it. A type answered by tapping lines can build on `TapQuestion.jsx`.
 
-3. Two registry lines: the rules file in `src/questions/rules.js` and the card in `src/questions/index.js`.
+3. Two registry lines: the rules file in `src/questions/rules.js` and the card in `src/questions/index.js`. When the answer does not fit in one line of text, add a `Review` component there (`{ step, response }`) for the exam review; it replaces `answerText` and `responseText`.
 
 Questions of the new type then get spaced review, re-queueing on a miss, the reference sheet, exams and the exam review with no other change. A question without a `plan` skips the strategy stages and goes straight to its card. For a subject without formulas, set `rules.keypadNeedsPlan`, `rules.questionsShowEquations` and `rules.equationsPerLesson` to fit.
 

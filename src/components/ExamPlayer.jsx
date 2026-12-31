@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { X, GraduationCap, Zap, Award, RotateCcw, Target, ChevronDown, CircleCheck, CircleX, Clock, ListChecks } from 'lucide-react'
 import QuestionFlow from './steps/QuestionFlow.jsx'
 import ProgressRing from './ui/ProgressRing.jsx'
@@ -11,11 +11,14 @@ import { formatDuration, pct } from '../utils/format.js'
 import { XP } from '../utils/xp.js'
 import { pickVerdict } from '../utils/plan.js'
 import { makeDraft, readDraft } from '../utils/draft.js'
+import { stepInSession } from '../utils/fresh.js'
 import { questionType } from '../questions/index.js'
 import { labels, ReferenceIcon } from '../utils/subject.js'
 
 const noXp = () => 0
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1)
+/** "a and b", "a, b, and c" */
+const listed = (a) => (a.length > 2 ? `${a.slice(0, -1).join(', ')}, and ${a.at(-1)}` : a.join(' and '))
 
 /**
  * End-of-module and end-of-phase exams. Same question types as the lessons, harder, with
@@ -34,7 +37,12 @@ export default function ExamPlayer({ session: initial, save, onExit, onRetake })
 
   const index = run.questionIndex
   const qid = run.queue[index]
-  const current = examStepIndex[qid]
+  // Questions with fresh numbers get them from the place in this attempt, so a retake asks new ones.
+  const stepAt = (id, i) => stepInSession(examStepIndex[id]?.step, initial, i)
+  const current = useMemo(() => {
+    const entry = examStepIndex[qid]
+    return entry && { ...entry, step: stepInSession(entry.step, { startedAt: initial.startedAt }, index) }
+  }, [qid, index, initial.startedAt])
   const [draft] = useState(() => readDraft(initial, current?.step))
 
   const elapsedTotal = (r) => r.elapsedMs + (Date.now() - mountedAt)
@@ -125,7 +133,7 @@ export default function ExamPlayer({ session: initial, save, onExit, onRetake })
             </h2>
             <ol className="mt-2 space-y-2">
               {run.queue.map((id, i) => (
-                <ReviewItem key={id} n={i + 1} step={examStepIndex[id]?.step} answer={summary.answers[id] ?? null} />
+                <ReviewItem key={id} n={i + 1} step={stepAt(id, i)} answer={summary.answers[id] ?? null} />
               ))}
             </ol>
           </div>
@@ -147,6 +155,8 @@ export default function ExamPlayer({ session: initial, save, onExit, onRetake })
   /* ---------------- intro ---------------- */
   if (!run.started) {
     const derivations = exam.questions.filter((q) => q.plan?.derive).length
+    // The parts this exam really scores; the line is left out when every question is just its answer.
+    const parts = [exam.questions.some((q) => q.plan) && `the ${labels.reference.items} you pick`, derivations > 0 && 'the derivation', 'the answer'].filter(Boolean)
     return (
       <div className="flex h-dvh flex-col bg-ink-900 pt-[env(safe-area-inset-top)]">
         <header className="flex items-center px-3 pt-2">
@@ -164,7 +174,7 @@ export default function ExamPlayer({ session: initial, save, onExit, onRetake })
             <ul className="mt-5 space-y-2 text-[15px] leading-relaxed text-slate-200">
               <li>· {exam.questions.length} questions, about {exam.minutes ?? exam.questions.length * 2} minutes, pass mark {pct(exam.passMark)}.</li>
               {derivations > 0 && <li>· {derivations} of them ask you to derive the formula before any numbers.</li>}
-              <li>· Each question scores its parts: the {labels.reference.items} you pick, the derivation, and the answer.</li>
+              {parts.length > 1 && <li>· Each question scores its parts: {listed(parts)}.</li>}
               <li>· No feedback until the end, then a full review of every question.</li>
               <li>
                 · The {labels.reference.title.toLowerCase()} ({labels.reference.buttonSymbol}) is open the whole time. Close the app any time and you resume on the same question.
@@ -264,6 +274,7 @@ function ReviewItem({ n, step, answer }) {
   if (!step) return null
   const picked = new Set(answer?.response?.picked ?? [])
   const d = step.plan?.derive
+  const Review = questionType(step)?.Review
   return (
     <li className="rounded-2xl border border-white/10 bg-ink-800">
       <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} className="flex w-full items-start gap-3 p-3 text-left">
@@ -312,15 +323,19 @@ function ReviewItem({ n, step, answer }) {
             </PartLine>
           )}
           <PartLine ok={answer?.parts?.answer} label="Answer">
-            <div>
-              You gave: <RichText text={yourAnswerText(step, answer?.response)} />
-              {!answer?.parts?.answer && (
-                <>
-                  {' '}
-                  · Answer: <RichText text={correctAnswerText(step)} className="font-semibold text-white" />
-                </>
-              )}
-            </div>
+            {Review ? (
+              <Review step={step} response={answer?.response ?? null} />
+            ) : (
+              <div>
+                You gave: <RichText text={yourAnswerText(step, answer?.response)} />
+                {!answer?.parts?.answer && (
+                  <>
+                    {' '}
+                    · Answer: <RichText text={correctAnswerText(step)} className="font-semibold text-white" />
+                  </>
+                )}
+              </div>
+            )}
             <div className="mt-1">
               <RichText text={questionType(step)?.explanation(step) ?? ''} />
             </div>
